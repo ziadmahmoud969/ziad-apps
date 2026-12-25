@@ -1,37 +1,35 @@
 {
-  "schema": 1,
-  "updated_at": "2026-12-25T10:49:49Z",
-  "apps": {
-    "english": {
-      "name": "English Learning App",
-      "package": "com.ziad.englishapp",
-      "version": "3.32",
-      "version_code": 40,
-      "size_bytes": 4367564,
-      "sha256": "1842c8ddaea2010405276a3d9e6c3ac4c63935d7ee19486f74bf16ab07b2b2c7",
-      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.32/english-app-v3.32-38e46858.apk",
-      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.32/english-app-v3.32-38e46858.apk",
-      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.32",
-      "released_at": "2026-12-25T10:49:10Z",
-      "notes": [
-        "قسم الكلمات بشكل جديد: كل كلمة مستطيل فيه صورة الكلمة والشرح جانبها",
-        "الكلمات متقسمة تصنيفات فرعية جوه كل قايمة (المطبخ، الصالة، الحمام، الأرضية...)",
-        "صور حقيقية للكلمات بدل الإيموجي الغلط، وكل الصور جوّه التطبيق",
-        "زرار مايك جنب الصوت لكل كلمة: يسمعك تقولها ولو غلط يعيد الصوت (اختياري)",
-        "وحدة 4 بقت 35 كلمة، وإجمالي الكلمات بقى 1450"
-      ]
-    },
-    "quicknotes": {
-      "name": "QuickNotes",
-      "package": "com.ziad.quicknotes",
-      "version": "2.10",
-      "version_code": 13,
-      "size_bytes": 4538951,
-      "sha256": "497983eaad84284e56ca1c22fa66a19dc2f2bcfb0a23d9f3ebbf728d32ef0e06",
-      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/quicknotes-v2.10/quicknotes-2.10-4c8ead15.apk",
-      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/raw/main/apk/quicknotes-2.10.apk",
-      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/quicknotes-v2.10",
-      "released_at": "2026-12-25T08:37:17Z"
-    }
+ "schema": 1,
+ "updated_at": "2026-12-25T10:55:29Z",
+ "apps": {
+  "english": {
+   "name": "English Learning App",
+   "package": "com.ziad.englishapp",
+   "version": "3.33",
+   "version_code": 41,
+   "size_bytes": 4375756,
+   "sha256": "a3af8e2b70a0882cf7462a9170097cbfe106397a103450911839d77718bd76aa",
+   "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.33/english-app-v3.33-7067d158.apk",
+   "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.33/english-app-v3.33-7067d158.apk",
+   "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.33",
+   "released_at": "2026-12-25T10:54:57Z",
+   "notes": [
+    "مساعد ذكاء اصطناعي جوه التطبيق — زرار «اسأل» في الرئيسية وجوه كل وحدة.",
+    "تحط مفتاح Gemini من الإعدادات، والمفتاح بيتخزن على جهازك بس.",
+    "لو مفيش مفتاح أو النت قطع، المساعد بيجاوبك من المنهج: تبدأ منين، الوحدة فيها إيه، وشرح القاعدة."
+   ]
+  },
+  "quicknotes": {
+   "name": "QuickNotes",
+   "package": "com.ziad.quicknotes",
+   "version": "2.10",
+   "version_code": 13,
+   "size_bytes": 4538951,
+   "sha256": "497983eaad84284e56ca1c22fa66a19dc2f2bcfb0a23d9f3ebbf728d32ef0e06",
+   "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/quicknotes-v2.10/quicknotes-2.10-4c8ead15.apk",
+   "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/raw/main/apk/quicknotes-2.10.apk",
+   "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/quicknotes-v2.10",
+   "released_at": "2026-12-25T08:37:17Z"
   }
+ }
 }
