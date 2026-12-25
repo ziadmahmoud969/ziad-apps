@@ -1,23 +1,24 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T09:19:46Z",
+  "updated_at": "2026-12-25T09:39:57Z",
   "apps": {
     "english": {
       "name": "English Learning App",
       "package": "com.ziad.englishapp",
-      "version": "3.12",
-      "version_code": 20,
-      "size_bytes": 375305,
-      "sha256": "63256425f3cbecdb09e0d77f5c454109150622eee493d05ca9ce15f356380284",
-      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.12/english-app-v3.12-ee54ab10.apk",
-      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.12/english-app-v3.12-ee54ab10.apk",
-      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.12",
-      "released_at": "2026-12-25T09:18:24Z",
+      "version": "3.17",
+      "version_code": 25,
+      "size_bytes": 2393983,
+      "sha256": "06e3d8d433335a06fd6aab5fb18c87bac776b9b87b461cff256c53fa3e256b66",
+      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.17/english-app-v3.17-69417449.apk",
+      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.17/english-app-v3.17-69417449.apk",
+      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.17",
+      "released_at": "2026-12-25T09:39:06Z",
       "notes": [
-        "دايرة الحساب بقت جزء من سطر الهيدر في الرئيسية والدروس، مش عنصر طاير فوق المحتوى",
-        "زرار الإعدادات مفتوح بالكامل للضغط، وفي مسافة واضحة بينه وبين الدايرة",
-        "الضغط على الدايرة بيفتح شاشة الحساب زي الأول",
-        "شاشة الحساب زرار الرجوع فيها مش متغطي، وشاشة الإعدادات سليمة"
+        "اختبار المستوى الجديد: 40 سؤال في 20 دقيقة، تكيّفي — بيصعّب ويصعّب على حسب إجاباتك",
+        "4 أقسام: نحو، مفردات، استماع بصوت جوه التطبيق (15 مقطع)، وقراءة",
+        "مفيش رجوع لسؤال فات، والساعة بتحمرّ في آخر دقيقتين والاختبار بيتقفل لوحده",
+        "نتيجة + تحليل: درجة من 40، مستواك، تحليل لكل نوع ولكل صعوبة، وأضعف نقطة ونصيحة عليها",
+        "Speaking Q&A بقى من غير أي عدّاد — التسجيل بيكمّل لحد ما تدوس Stop"
       ]
     },
     "quicknotes": {
