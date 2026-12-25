@@ -1,23 +1,24 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T10:07:22Z",
+  "updated_at": "2026-12-25T10:49:49Z",
   "apps": {
     "english": {
       "name": "English Learning App",
       "package": "com.ziad.englishapp",
-      "version": "3.31",
-      "version_code": 39,
-      "size_bytes": 3560008,
-      "sha256": "3ae28cd95f5418ca88b2bd57d0d67e2485941816e1766c446a889040ab41af3c",
-      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.31/english-app-v3.31-7db713e7.apk",
-      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.31/english-app-v3.31-7db713e7.apk",
-      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.31",
-      "released_at": "2026-12-25T10:07:22Z",
+      "version": "3.32",
+      "version_code": 40,
+      "size_bytes": 4367564,
+      "sha256": "1842c8ddaea2010405276a3d9e6c3ac4c63935d7ee19486f74bf16ab07b2b2c7",
+      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.32/english-app-v3.32-38e46858.apk",
+      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.32/english-app-v3.32-38e46858.apk",
+      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.32",
+      "released_at": "2026-12-25T10:49:10Z",
       "notes": [
-        "مستوى B1 كامل: 12 وحدة جديدة: المنهج بقى 36 وحدة و1440 كلمة",
-        "الخطة اتغيّرت بالكامل: 12 يوم = 12 وحدة، وكل يوم 4 مهام (درس وفيديو · كلمات · قاعدة وتمارين · شادوينج)",
-        "الشادوينج بقى مهمة يومية جوه الخطة، وكل 3 أيام فيه يوم مراجعة",
-        "المضارع التام و used to والشرط التاني والمبني للمجهول والكلام المنقول والأفعال المركّبة"
+        "قسم الكلمات بشكل جديد: كل كلمة مستطيل فيه صورة الكلمة والشرح جانبها",
+        "الكلمات متقسمة تصنيفات فرعية جوه كل قايمة (المطبخ، الصالة، الحمام، الأرضية...)",
+        "صور حقيقية للكلمات بدل الإيموجي الغلط، وكل الصور جوّه التطبيق",
+        "زرار مايك جنب الصوت لكل كلمة: يسمعك تقولها ولو غلط يعيد الصوت (اختياري)",
+        "وحدة 4 بقت 35 كلمة، وإجمالي الكلمات بقى 1450"
       ]
     },
     "quicknotes": {
