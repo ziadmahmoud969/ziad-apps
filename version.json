@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T09:54:46Z",
+  "updated_at": "2026-12-25T10:07:22Z",
   "apps": {
     "english": {
       "name": "English Learning App",
       "package": "com.ziad.englishapp",
-      "version": "3.25",
-      "version_code": 33,
-      "size_bytes": 2656788,
-      "sha256": "ca68ebfd36c267329770842734bb2fdefc00ecc3418778c75c3f7f7896fb7851",
-      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.25/english-app-v3.25-d2162349.apk",
-      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.25/english-app-v3.25-d2162349.apk",
-      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.25",
-      "released_at": "2026-12-25T09:54:46Z",
+      "version": "3.31",
+      "version_code": 39,
+      "size_bytes": 3560008,
+      "sha256": "3ae28cd95f5418ca88b2bd57d0d67e2485941816e1766c446a889040ab41af3c",
+      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.31/english-app-v3.31-7db713e7.apk",
+      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.31/english-app-v3.31-7db713e7.apk",
+      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.31",
+      "released_at": "2026-12-25T10:07:22Z",
       "notes": [
-        "الوحدات 6 و7 و8 في A1: At the shop · Every day · Work and jobs",
-        "75 كلمة جديدة (بقى عندك 740 كلمة) + this/that/these/those والمضارع البسيط و What do you do?",
-        "كل وحدة بفيديو يوتيوب مدمج بصورة تظهر بدل الشاشة السودة",
-        "12 تمرين بتصحيح فوري لكل وحدة، والوحدات 1-8 مفتوحين بالترتيب"
+        "مستوى B1 كامل: 12 وحدة جديدة: المنهج بقى 36 وحدة و1440 كلمة",
+        "الخطة اتغيّرت بالكامل: 12 يوم = 12 وحدة، وكل يوم 4 مهام (درس وفيديو · كلمات · قاعدة وتمارين · شادوينج)",
+        "الشادوينج بقى مهمة يومية جوه الخطة، وكل 3 أيام فيه يوم مراجعة",
+        "المضارع التام و used to والشرط التاني والمبني للمجهول والكلام المنقول والأفعال المركّبة"
       ]
     },
     "quicknotes": {
