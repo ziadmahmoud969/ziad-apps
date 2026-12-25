@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T08:59:14Z",
+  "updated_at": "2026-12-25T09:07:46Z",
   "apps": {
     "english": {
       "name": "English Learning App",
       "package": "com.ziad.englishapp",
-      "version": "3.9",
-      "version_code": 16,
-      "size_bytes": 371209,
-      "sha256": "c782452351e9735525654f3720a45686c09ca57f1bc785daa3c153f2258c05c9",
-      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.9/english-app-v3.9-020686e7.apk",
-      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/raw/main/apk/english-app-3.7.apk",
-      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.9",
-      "released_at": "2026-12-25T08:55:28Z",
+      "version": "3.11",
+      "version_code": 19,
+      "size_bytes": 375305,
+      "sha256": "8f05e16fbbde2d76a3a5b35c4834a5eb80f430b52ce48bf4c0f75adc6844633d",
+      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.11/english-app-v3.11-1bc99450.apk",
+      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.11/english-app-v3.11-1bc99450.apk",
+      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.11",
+      "released_at": "2026-12-25T09:07:26Z",
       "notes": [
-        "أيقونة لكل كلمة في A1 وA2 وB1 (540 كلمة)",
-        "التحديث بيتنزّل ويتثبّت جوه التطبيق بشريط تقدم",
-        "نافذة تحديث أول ما التطبيق يفتح وفيها الجديد في كل نسخة",
-        "الشاشة الرئيسية عربي، والدروس والأسئلة إنجليزي",
-        "زرار «شارك التطبيق» و«شارك الملف» في الإعدادات"
+        "التطبيق بيفتح على الرئيسية على طول، مش هتعمل تسجيل دخول كل مرة",
+        "الجلسة بتتجدد بصمت، ومفيش تسجيل خروج تلقائي",
+        "الترجمة العربية للجُمل في مستوى A1 بس",
+        "اختبار المستوى إجباري قبل استخدام التطبيق",
+        "التحديث بيتأكد من أحدث نسخة وبيتحقق من الملف بعد التنزيل"
       ]
     },
     "quicknotes": {
