@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T07:55:05Z",
+  "updated_at": "2026-12-25T08:05:12Z",
   "apps": {
     "english": {
       "name": "English Learning App",
@@ -17,14 +17,14 @@
     "quicknotes": {
       "name": "QuickNotes",
       "package": "com.ziad.quicknotes",
-      "version": "2.5",
-      "version_code": 8,
-      "size_bytes": 4524483,
-      "sha256": "f8796c7b9dc1aefc15586b759aecb996de64b0db615be428b5c9fcec11a9a3b0",
-      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/quicknotes-v2.5/quicknotes-2.5-393e5f53.apk",
-      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/raw/main/apk/quicknotes-2.5.apk",
-      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/quicknotes-v2.5",
-      "released_at": "2026-12-25T07:55:05Z"
+      "version": "2.6",
+      "version_code": 9,
+      "size_bytes": 4525723,
+      "sha256": "590a5008470e841721b6b0e85d8b26682c7fff895163bcccedcb3f14e72d5e90",
+      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/quicknotes-v2.6/quicknotes-2.6-be2c8f37.apk",
+      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/raw/main/apk/quicknotes-2.6.apk",
+      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/quicknotes-v2.6",
+      "released_at": "2026-12-25T08:05:12Z"
     }
   }
 }
