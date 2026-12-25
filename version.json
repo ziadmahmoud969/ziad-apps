@@ -1,24 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T09:39:57Z",
+  "updated_at": "2026-12-25T09:54:46Z",
   "apps": {
     "english": {
       "name": "English Learning App",
       "package": "com.ziad.englishapp",
-      "version": "3.17",
-      "version_code": 25,
-      "size_bytes": 2393983,
-      "sha256": "06e3d8d433335a06fd6aab5fb18c87bac776b9b87b461cff256c53fa3e256b66",
-      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.17/english-app-v3.17-69417449.apk",
-      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.17/english-app-v3.17-69417449.apk",
-      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.17",
-      "released_at": "2026-12-25T09:39:06Z",
+      "version": "3.25",
+      "version_code": 33,
+      "size_bytes": 2656788,
+      "sha256": "ca68ebfd36c267329770842734bb2fdefc00ecc3418778c75c3f7f7896fb7851",
+      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.25/english-app-v3.25-d2162349.apk",
+      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.25/english-app-v3.25-d2162349.apk",
+      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.25",
+      "released_at": "2026-12-25T09:54:46Z",
       "notes": [
-        "اختبار المستوى الجديد: 40 سؤال في 20 دقيقة، تكيّفي — بيصعّب ويصعّب على حسب إجاباتك",
-        "4 أقسام: نحو، مفردات، استماع بصوت جوه التطبيق (15 مقطع)، وقراءة",
-        "مفيش رجوع لسؤال فات، والساعة بتحمرّ في آخر دقيقتين والاختبار بيتقفل لوحده",
-        "نتيجة + تحليل: درجة من 40، مستواك، تحليل لكل نوع ولكل صعوبة، وأضعف نقطة ونصيحة عليها",
-        "Speaking Q&A بقى من غير أي عدّاد — التسجيل بيكمّل لحد ما تدوس Stop"
+        "الوحدات 6 و7 و8 في A1: At the shop · Every day · Work and jobs",
+        "75 كلمة جديدة (بقى عندك 740 كلمة) + this/that/these/those والمضارع البسيط و What do you do?",
+        "كل وحدة بفيديو يوتيوب مدمج بصورة تظهر بدل الشاشة السودة",
+        "12 تمرين بتصحيح فوري لكل وحدة، والوحدات 1-8 مفتوحين بالترتيب"
       ]
     },
     "quicknotes": {
