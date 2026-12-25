@@ -1,24 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T09:07:46Z",
+  "updated_at": "2026-12-25T09:19:46Z",
   "apps": {
     "english": {
       "name": "English Learning App",
       "package": "com.ziad.englishapp",
-      "version": "3.11",
-      "version_code": 19,
+      "version": "3.12",
+      "version_code": 20,
       "size_bytes": 375305,
-      "sha256": "8f05e16fbbde2d76a3a5b35c4834a5eb80f430b52ce48bf4c0f75adc6844633d",
-      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.11/english-app-v3.11-1bc99450.apk",
-      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.11/english-app-v3.11-1bc99450.apk",
-      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.11",
-      "released_at": "2026-12-25T09:07:26Z",
+      "sha256": "63256425f3cbecdb09e0d77f5c454109150622eee493d05ca9ce15f356380284",
+      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.12/english-app-v3.12-ee54ab10.apk",
+      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.12/english-app-v3.12-ee54ab10.apk",
+      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.12",
+      "released_at": "2026-12-25T09:18:24Z",
       "notes": [
-        "التطبيق بيفتح على الرئيسية على طول، مش هتعمل تسجيل دخول كل مرة",
-        "الجلسة بتتجدد بصمت، ومفيش تسجيل خروج تلقائي",
-        "الترجمة العربية للجُمل في مستوى A1 بس",
-        "اختبار المستوى إجباري قبل استخدام التطبيق",
-        "التحديث بيتأكد من أحدث نسخة وبيتحقق من الملف بعد التنزيل"
+        "دايرة الحساب بقت جزء من سطر الهيدر في الرئيسية والدروس، مش عنصر طاير فوق المحتوى",
+        "زرار الإعدادات مفتوح بالكامل للضغط، وفي مسافة واضحة بينه وبين الدايرة",
+        "الضغط على الدايرة بيفتح شاشة الحساب زي الأول",
+        "شاشة الحساب زرار الرجوع فيها مش متغطي، وشاشة الإعدادات سليمة"
       ]
     },
     "quicknotes": {
