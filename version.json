@@ -1,36 +1,36 @@
 {
- "schema": 1,
- "updated_at": "2026-12-25T11:09:02Z",
- "apps": {
-  "english": {
-   "name": "English Learning App",
-   "package": "com.ziad.englishapp",
-   "version": "3.34",
-   "version_code": 42,
-   "size_bytes": 4371660,
-   "sha256": "591bafb53e0fd79613ee49230e7011dc9d687e5c3f154a8f8543a3ccdca21fb9",
-   "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.34/english-app-v3.34-403ea090.apk",
-   "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.34/english-app-v3.34-403ea090.apk",
-   "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.34",
-   "released_at": "2026-12-25T11:08:26Z",
-   "notes": [
-    "كل مهمة في الخطة تفتح شاشتها الصحيحة: الدرس، الكلمات، القاعدة والتمارين، أو الشادوينج.",
-    "مستوى التطبيق يتبع نتيجة اختبار تحديد المستوى في الرئيسية والخطة والوحدات والإعدادات.",
-    "إصلاح النصوص المعروضة بترتيب معكوس في الدروس القديمة ونتيجة الاختبار.",
-    "تصحيح عدد أيام الخطة ليعرض اليوم 1 من 12."
-   ]
-  },
-  "quicknotes": {
-   "name": "QuickNotes",
-   "package": "com.ziad.quicknotes",
-   "version": "2.10",
-   "version_code": 13,
-   "size_bytes": 4538951,
-   "sha256": "497983eaad84284e56ca1c22fa66a19dc2f2bcfb0a23d9f3ebbf728d32ef0e06",
-   "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/quicknotes-v2.10/quicknotes-2.10-4c8ead15.apk",
-   "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/raw/main/apk/quicknotes-2.10.apk",
-   "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/quicknotes-v2.10",
-   "released_at": "2026-12-25T08:37:17Z"
+  "schema": 1,
+  "updated_at": "2026-12-25T11:37:14Z",
+  "apps": {
+    "english": {
+      "name": "English Learning App",
+      "package": "com.ziad.englishapp",
+      "version": "3.35",
+      "version_code": 43,
+      "size_bytes": 4379916,
+      "sha256": "c01403a1bdece97f99650a48dba3421360e7e364cea0501380e614a0baacd848",
+      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.35/english-app-3.35-974cce07.apk",
+      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.35/english-app-3.35-974cce07.apk",
+      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.35",
+      "released_at": "2026-12-25T11:37:14Z",
+      "notes": [
+        "الفيديو بقى يشتغل جوه التطبيق على شاشة لوحدها",
+        "شيلنا شرائط المستويات، التطبيق بقى على مستواك بس",
+        "كويز صغير آخر كل وحدة: 6 أسئلة من غير وقت",
+        "امتحان بوابة بعد الوحدة 6 وبعد 12، لازم 60% تفتح اللي بعده"
+      ]
+    },
+    "quicknotes": {
+      "name": "QuickNotes",
+      "package": "com.ziad.quicknotes",
+      "version": "2.10",
+      "version_code": 13,
+      "size_bytes": 4538951,
+      "sha256": "497983eaad84284e56ca1c22fa66a19dc2f2bcfb0a23d9f3ebbf728d32ef0e06",
+      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/quicknotes-v2.10/quicknotes-2.10-4c8ead15.apk",
+      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/raw/main/apk/quicknotes-2.10.apk",
+      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/quicknotes-v2.10",
+      "released_at": "2026-12-25T08:37:17Z"
+    }
   }
- }
 }
