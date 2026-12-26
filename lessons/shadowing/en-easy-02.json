@@ -1,0 +1,58 @@
+{
+ "id": "en-easy-02",
+ "level": "A2",
+ "title": "Do you speak another language?",
+ "channel": "Easy English",
+ "videoId": "RpIQnLllZx0",
+ "source": "https://www.youtube.com/watch?v=RpIQnLllZx0",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 27.0,
+   "end": 28.92,
+   "en": "Do you speak another language?",
+   "ipa": "/duː juː spiːk əˈnʌðə ˈlæŋɡwɪdʒ/",
+   "ar": "بتتكلم لغة تانية؟"
+  },
+  {
+   "i": 1,
+   "start": 30.0,
+   "end": 31.3,
+   "en": "Yes, I do.",
+   "ipa": "/jes aɪ duː/",
+   "ar": "أيوه."
+  },
+  {
+   "i": 2,
+   "start": 33.0,
+   "end": 34.92,
+   "en": "Which language do you speak?",
+   "ipa": "/wɪtʃ ˈlæŋɡwɪdʒ duː juː spiːk/",
+   "ar": "بتتكلم أنهي لغة؟"
+  },
+  {
+   "i": 3,
+   "start": 35.0,
+   "end": 36.92,
+   "en": "I speak Russian and Ukrainian.",
+   "ipa": "/aɪ spiːk ˈrʌʃən ənd juːˈkreɪniən/",
+   "ar": "بتكلم روسي وأوكراني."
+  },
+  {
+   "i": 4,
+   "start": 59.0,
+   "end": 60.54,
+   "en": "It's my first language.",
+   "ipa": "/ɪts maɪ fɜːst ˈlæŋɡwɪdʒ/",
+   "ar": "دي لغتي الأم."
+  },
+  {
+   "i": 5,
+   "start": 62.0,
+   "end": 63.54,
+   "en": "I just speak English.",
+   "ipa": "/aɪ dʒʌst spiːk ˈɪŋɡlɪʃ/",
+   "ar": "أنا بتكلم إنجليزي بس."
+  }
+ ]
+}
