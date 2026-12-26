@@ -1,0 +1,58 @@
+{
+ "id": "en-theatre-03",
+ "level": "B1",
+ "title": "A Midsummer Night's Dream",
+ "channel": "National Theatre",
+ "videoId": "AeHJ7MJf1r0",
+ "source": "https://www.youtube.com/watch?v=AeHJ7MJf1r0",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.08,
+   "en": "Come, sit thee down upon this flowery bed.",
+   "ipa": "/kʌm sɪt ðiː daʊn əˈpɒn ðɪs ˈflaʊəri bed/",
+   "ar": "تعالى اقعد على السرير المورّد ده."
+  },
+  {
+   "i": 1,
+   "start": 9.0,
+   "end": 12.46,
+   "en": "And stick musk roses in thy sleek smooth head.",
+   "ipa": "/ənd stɪk mʌsk ˈrəʊzɪz ɪn ðaɪ sliːk smuːð hed/",
+   "ar": "وحطّ ورد المسك في شعرك الناعم."
+  },
+  {
+   "i": 2,
+   "start": 27.0,
+   "end": 28.3,
+   "en": "Where's Peaseblossom?",
+   "ipa": "/weəz ˈpiːzblɒsəm/",
+   "ar": "فين بيزبلوسوم؟"
+  },
+  {
+   "i": 3,
+   "start": 30.0,
+   "end": 31.3,
+   "en": "Ready.",
+   "ipa": "/ˈredi/",
+   "ar": "حاضرة."
+  },
+  {
+   "i": 4,
+   "start": 33.0,
+   "end": 34.54,
+   "en": "Scratch my head, Peaseblossom.",
+   "ipa": "/skrætʃ maɪ hed ˈpiːzblɒsəm/",
+   "ar": "هرشلي في دماغي يا بيزبلوسوم."
+  },
+  {
+   "i": 5,
+   "start": 39.0,
+   "end": 41.69,
+   "en": "Get you your weapons in your hand.",
+   "ipa": "/ɡet juː jɔː ˈwepənz ɪn jɔː hænd/",
+   "ar": "خد سلاحك في إيدك."
+  }
+ ]
+}
