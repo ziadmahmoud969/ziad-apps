@@ -1,14 +1,114 @@
 {
- "schema": 1,
+ "schema": 2,
  "updated": "2026-12-26",
- "lessons": [
+ "channels": [
   {
-   "id": "en-01",
-   "title": "Personal introduction",
-   "level": "A1",
-   "videoId": "IqrOfwqrjtU",
-   "file": "en-01.json",
-   "sentences": 12
+   "id": "easy-english",
+   "name": "Easy English",
+   "kind": "learn",
+   "tint": "#6B3FF2",
+   "desc": "مقابلات في الشارع بإنجليزي حقيقي وبسيط",
+   "videos": [
+    {
+     "id": "en-easy-01",
+     "title": "What are you doing today?",
+     "videoId": "G2xWg2ckKHI",
+     "file": "en-easy-01.json",
+     "level": "A2",
+     "minutes": 1
+    },
+    {
+     "id": "en-easy-02",
+     "title": "Do you speak another language?",
+     "videoId": "RpIQnLllZx0",
+     "file": "en-easy-02.json",
+     "level": "A2",
+     "minutes": 1
+    },
+    {
+     "id": "en-easy-03",
+     "title": "A message to the world",
+     "videoId": "hCeMliPzG6A",
+     "file": "en-easy-03.json",
+     "level": "B1",
+     "minutes": 1
+    }
+   ]
+  },
+  {
+   "id": "national-theatre",
+   "name": "National Theatre",
+   "kind": "theatre",
+   "tint": "#B23B5B",
+   "desc": "مشاهد من مسرحيات كلاسيكية",
+   "videos": [
+    {
+     "id": "en-theatre-01",
+     "title": "Romeo & Juliet — the balcony",
+     "videoId": "iQCqmyvqfzQ",
+     "file": "en-theatre-01.json",
+     "level": "B1",
+     "minutes": 1
+    },
+    {
+     "id": "en-theatre-02",
+     "title": "Macbeth — O full of scorpions",
+     "videoId": "aQNxioB-dQM",
+     "file": "en-theatre-02.json",
+     "level": "B1",
+     "minutes": 1
+    },
+    {
+     "id": "en-theatre-03",
+     "title": "A Midsummer Night's Dream",
+     "videoId": "AeHJ7MJf1r0",
+     "file": "en-theatre-03.json",
+     "level": "B1",
+     "minutes": 1
+    }
+   ]
+  },
+  {
+   "id": "zafaron",
+   "name": "Learn English with Movies",
+   "kind": "movie",
+   "tint": "#1F6FB2",
+   "desc": "مشاهد قصيرة من أفلام",
+   "videos": [
+    {
+     "id": "en-movie-01",
+     "title": "Harry Potter — meeting for the first time",
+     "videoId": "gm9iyEvnVTA",
+     "file": "en-movie-01.json",
+     "level": "A2",
+     "minutes": 1
+    }
+   ]
+  },
+  {
+   "id": "english-singsing",
+   "name": "English Singsing",
+   "kind": "cartoon",
+   "tint": "#1F9D63",
+   "desc": "كرتون وحوارات بسيطة",
+   "videos": [
+    {
+     "id": "en-cartoon-01",
+     "title": "Whose bike is this?",
+     "videoId": "nsqfrAF7OLI",
+     "file": "en-cartoon-01.json",
+     "level": "A1",
+     "minutes": 1
+    },
+    {
+     "id": "en-cartoon-02",
+     "title": "Can I come in?",
+     "videoId": "jTkZFqu3FsQ",
+     "file": "en-cartoon-02.json",
+     "level": "A1",
+     "minutes": 1
+    }
+   ]
   }
  ]
 }
