@@ -1,0 +1,58 @@
+{
+ "id": "en-easy-01",
+ "level": "A2",
+ "title": "What are you doing today?",
+ "channel": "Easy English",
+ "videoId": "G2xWg2ckKHI",
+ "source": "https://www.youtube.com/watch?v=G2xWg2ckKHI",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 1.92,
+   "en": "What are you doing today?",
+   "ipa": "/wɒt ə juː ˈduːɪŋ təˈdeɪ/",
+   "ar": "بتعمل إيه النهاردة؟"
+  },
+  {
+   "i": 1,
+   "start": 8.0,
+   "end": 10.31,
+   "en": "I'm working at the National Museum.",
+   "ipa": "/aɪm ˈwɜːkɪŋ ət ðə ˈnæʃənəl mjuˈziːəm/",
+   "ar": "بشتغل في المتحف القومي."
+  },
+  {
+   "i": 2,
+   "start": 32.0,
+   "end": 33.92,
+   "en": "I'm delivering parcels by bicycle.",
+   "ipa": "/aɪm dɪˈlɪvərɪŋ ˈpɑːsl̩z baɪ ˈbaɪsɪkl̩/",
+   "ar": "بوصّل طرود بالعجلة."
+  },
+  {
+   "i": 3,
+   "start": 40.0,
+   "end": 41.92,
+   "en": "That's more than one question.",
+   "ipa": "/ðæts mɔː ðən wʌn ˈkwestʃən/",
+   "ar": "ده أكتر من سؤال."
+  },
+  {
+   "i": 4,
+   "start": 48.0,
+   "end": 50.31,
+   "en": "About a hundred and fifty kilos.",
+   "ipa": "/əˈbaʊt ə ˈhʌndrəd ənd ˈfɪfti ˈkiːləʊz/",
+   "ar": "حوالي مية وخمسين كيلو."
+  },
+  {
+   "i": 5,
+   "start": 55.0,
+   "end": 57.31,
+   "en": "That's what I do at Christmas.",
+   "ipa": "/ðæts wɒt aɪ duː ət ˈkrɪsməs/",
+   "ar": "ده اللي بعمله في الكريسماس."
+  }
+ ]
+}
