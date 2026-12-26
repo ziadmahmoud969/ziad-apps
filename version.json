@@ -1,23 +1,19 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T12:02:39Z",
+  "updated_at": "2026-12-26T05:35:33Z",
   "apps": {
     "english": {
       "name": "English Learning App",
       "package": "com.ziad.englishapp",
-      "version": "3.36",
-      "version_code": 44,
-      "size_bytes": 4379916,
-      "sha256": "7b9d3881265f618688531497ea7ea309096b23c1358cab9a9d0ffdea91653dda",
-      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.36/english-app-3.36-bec06fc9.apk",
-      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.36/english-app-3.36-bec06fc9.apk",
-      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.36",
-      "released_at": "2026-12-25T12:02:39Z",
-      "notes": [
-        "زرار التحديث في البانر بقى ينزّل جوه التطبيق زي شاشة التحديثات",
-        "شريط تقدم أثناء التحميل",
-        "لو التطبيق مش مسموح له يثبّت، بيقولك تظبطها إزاي من جوه التطبيق"
-      ]
+      "version": "3.38",
+      "version_code": 46,
+      "size_bytes": 5734331,
+      "sha256": "28b1404fddcc51557585f66ab73887c2c74ab315b0ffa549a3d906667a3d890a",
+      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.38/english-app-3.38-e7ae7cba.apk",
+      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.38/english-app-3.38-e7ae7cba.apk",
+      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.38",
+      "released_at": "2026-12-26T05:35:33Z",
+      "notes": []
     },
     "quicknotes": {
       "name": "QuickNotes",
