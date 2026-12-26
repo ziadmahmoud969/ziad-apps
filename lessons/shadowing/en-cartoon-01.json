@@ -1,0 +1,58 @@
+{
+ "id": "en-cartoon-01",
+ "level": "A1",
+ "title": "Whose bike is this?",
+ "channel": "English Singsing",
+ "videoId": "nsqfrAF7OLI",
+ "source": "https://www.youtube.com/watch?v=nsqfrAF7OLI",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 2.0,
+   "end": 4.31,
+   "en": "What time do you get up?",
+   "ipa": "/wɒt taɪm duː juː ɡet ʌp/",
+   "ar": "بتصحى الساعة كام؟"
+  },
+  {
+   "i": 1,
+   "start": 6.0,
+   "end": 7.92,
+   "en": "I get up at six.",
+   "ipa": "/aɪ ɡet ʌp ət sɪks/",
+   "ar": "بصحى الساعة ستة."
+  },
+  {
+   "i": 2,
+   "start": 10.0,
+   "end": 12.69,
+   "en": "I go to school at seven thirty.",
+   "ipa": "/aɪ ɡəʊ tə skuːl ət ˈsevn̩ ˈθɜːti/",
+   "ar": "بروح المدرسة سبعة ونص."
+  },
+  {
+   "i": 3,
+   "start": 19.0,
+   "end": 20.54,
+   "en": "It's a new bike.",
+   "ipa": "/ɪts ə njuː baɪk/",
+   "ar": "دي عجلة جديدة."
+  },
+  {
+   "i": 4,
+   "start": 26.0,
+   "end": 27.54,
+   "en": "Whose bike is this?",
+   "ipa": "/huːz baɪk ɪz ðɪs/",
+   "ar": "عجلة مين دي؟"
+  },
+  {
+   "i": 5,
+   "start": 35.0,
+   "end": 36.54,
+   "en": "Is this your bike?",
+   "ipa": "/ɪz ðɪs jɔː baɪk/",
+   "ar": "دي عجلتك؟"
+  }
+ ]
+}
