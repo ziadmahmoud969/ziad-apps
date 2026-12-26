@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T16:26:01Z",
+  "updated_at": "2026-12-26T19:47:22Z",
   "apps": {
     "english": {
       "name": "English Learning App",
       "package": "com.ziad.englishapp",
-      "version": "3.42",
-      "version_code": 50,
+      "version": "3.43",
+      "version_code": 51,
       "size_bytes": 5759987,
-      "sha256": "112c56ea6935226a2b82a2434ad991bf2c362038b532e9d174f460e0b7844486",
-      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.42/english-app-3.42-112c56ea-ca0aba1c.apk",
-      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.42/english-app-3.42-112c56ea-ca0aba1c.apk",
-      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.42",
-      "released_at": "2026-12-26T16:25:20Z",
+      "sha256": "d9258ecbd2ae89d09abea1e6c7aa6e308c9b171d71c8e3e9a2f53de468ac0cdb",
+      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.43/english-app-3.43-d9258ecb-8ca1c18f.apk",
+      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.43/english-app-3.43-d9258ecb-8ca1c18f.apk",
+      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.43",
+      "released_at": "2026-12-26T19:46:42Z",
       "notes": []
     },
     "quicknotes": {
