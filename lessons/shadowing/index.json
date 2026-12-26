@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "updated": "2026-12-26",
+ "lessons": [
+  {
+   "id": "en-01",
+   "title": "Personal introduction",
+   "level": "A1",
+   "videoId": "IqrOfwqrjtU",
+   "file": "en-01.json",
+   "sentences": 12
+  }
+ ]
+}
