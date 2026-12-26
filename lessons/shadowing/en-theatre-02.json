@@ -1,0 +1,58 @@
+{
+ "id": "en-theatre-02",
+ "level": "B1",
+ "title": "Macbeth — O full of scorpions",
+ "channel": "National Theatre",
+ "videoId": "aQNxioB-dQM",
+ "source": "https://www.youtube.com/watch?v=aQNxioB-dQM",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.46,
+   "en": "How now, my lord, why do you keep alone?",
+   "ipa": "/haʊ naʊ maɪ lɔːd waɪ duː juː kiːp əˈləʊn/",
+   "ar": "إيه الأخبار يا مولاي، ليه قاعد لوحدك؟"
+  },
+  {
+   "i": 1,
+   "start": 15.0,
+   "end": 16.54,
+   "en": "What's done is done.",
+   "ipa": "/wɒts dʌn ɪz dʌn/",
+   "ar": "اللي حصل حصل."
+  },
+  {
+   "i": 2,
+   "start": 33.0,
+   "end": 35.31,
+   "en": "Let the frame of things disjoint.",
+   "ipa": "/let ðə freɪm əv θɪŋz dɪsˈdʒɔɪnt/",
+   "ar": "لو الدنيا هتتهد، خلّيها."
+  },
+  {
+   "i": 3,
+   "start": 40.0,
+   "end": 43.46,
+   "en": "We sleep in the affliction of these terrible dreams.",
+   "ipa": "/wiː sliːp ɪn ði əˈflɪkʃən əv ðiːz ˈterəbl̩ driːmz/",
+   "ar": "بننام في عذاب الأحلام المرعبة دي."
+  },
+  {
+   "i": 4,
+   "start": 59.0,
+   "end": 60.92,
+   "en": "Duncan is in his grave.",
+   "ipa": "/ˈdʌnkən ɪz ɪn hɪz ɡreɪv/",
+   "ar": "دَنكان في قبره."
+  },
+  {
+   "i": 5,
+   "start": 64.0,
+   "end": 65.92,
+   "en": "Nothing can touch him further.",
+   "ipa": "/ˈnʌθɪŋ kən tʌtʃ hɪm ˈfɜːðə/",
+   "ar": "مفيش حاجة تقدر تأذيه تاني."
+  }
+ ]
+}
