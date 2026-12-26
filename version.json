@@ -1,19 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T12:43:52Z",
+  "updated_at": "2026-12-26T15:35:00Z",
   "apps": {
     "english": {
       "name": "English Learning App",
       "package": "com.ziad.englishapp",
-      "version": "3.39",
-      "version_code": 47,
-      "size_bytes": 5734331,
-      "sha256": "8e18931cf40858f010da386754f4dbe7c79e320b639a2490b64aac5a528deddb",
-      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.39/english-app-3.39-8e18931c-b552a8c6.apk",
-      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.39/english-app-3.39-8e18931c-b552a8c6.apk",
-      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.39",
-      "released_at": "2026-12-26T12:43:52Z",
-      "notes": []
+      "version": "3.40",
+      "version_code": 48,
+      "size_bytes": 5746970,
+      "sha256": "9bb7bfe0bb516ff519bbe5806efe61cfb7be814bef30265b51cb3080ac713ef5",
+      "apk_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.40/english-app-3.40-9bb7bfe0-ee3fc340.apk",
+      "mirror_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/download/english-v3.40/english-app-3.40-9bb7bfe0-ee3fc340.apk",
+      "release_url": "https://github.com/ziadmahmoud969/ziad-apps/releases/tag/english-v3.40",
+      "released_at": "2026-12-26T15:28:10Z",
+      "notes": [
+        "شاشة الشادونج الجديدة: فيديو يوتيوب مضمّن جوه الشاشة والنص بيمشي مع الكلام",
+        "تسجيل صوتي أو كتابة، والنتيجة بتتحسب على الموبايل: دقة النطق والاكتمال والإجمالي",
+        "الدرس الأول جاهز (12 جملة) والدروس بقت ملفات JSON في الريبو"
+      ]
     },
     "quicknotes": {
       "name": "QuickNotes",
