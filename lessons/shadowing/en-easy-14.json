@@ -13,7 +13,7 @@
    "end": 13.89,
    "en": "No, I don't. Sorry. English.",
    "ipa": "/nəʊ aɪ dəʊnt ˈsɒriː ˈɪŋɡlɪʃ/",
-   "ar": "لا أنا لا. آسف. إنجليزي."
+   "ar": "لأ، مش بتكلم. آسف. إنجليزي."
   },
   {
    "i": 1,
@@ -21,7 +21,7 @@
    "end": 122.27,
    "en": "Do we count points?",
    "ipa": "/duː wiː kaʊnt pɔɪnts/",
-   "ar": "هل نحسب النقاط؟"
+   "ar": "بنجمع نقط؟"
   },
   {
    "i": 2,
@@ -29,7 +29,7 @@
    "end": 242.0,
    "en": "Now I have to guess you.",
    "ipa": "/naʊ aɪ həv tə ɡes juː/",
-   "ar": "الآن يجب أن أخمنك."
+   "ar": "دلوقتي لازم أخمّنك."
   },
   {
    "i": 3,
@@ -37,7 +37,7 @@
    "end": 368.0,
    "en": "My favorite color. Black. Yeah. Yes.",
    "ipa": "/maɪ ˈfeɪvəɪt ˈkʌlə blæk jæ jes/",
-   "ar": "اللون المفضل لدي. أسود. نعم. نعم."
+   "ar": "لوني المفضل. أسود. أيوه. أيوه."
   },
   {
    "i": 4,
@@ -45,7 +45,7 @@
    "end": 620.48,
    "en": "Nola and walks and stuff, but we do that anyway.",
    "ipa": "/ˈnəʊlə ənd wɔːks ənd stʌf bət wiː duː ðæt ˈeniːˌweɪ/",
-   "ar": "نولا وتمشي وأشياء من هذا القبيل، لكننا نفعل ذلك على أي حال."
+   "ar": "نولا وتمشيات وحاجات كده، بس إحنا بنعمل ده أصلًا."
   },
   {
    "i": 5,
@@ -53,7 +53,7 @@
    "end": 753.0,
    "en": "I think it was called Hob in the end.",
    "ipa": "/aɪ θɪŋk ɪt wəz kɔːld hɒb ɪn ðə end/",
-   "ar": "أعتقد أنه كان يسمى هوب في النهاية."
+   "ar": "أظن في الآخر كان اسمه هوب."
   },
   {
    "i": 6,
@@ -61,7 +61,7 @@
    "end": 842.0,
    "en": "Who would survive longer in a zombie apocalypse?",
    "ipa": "/huː wʊd səˈvaɪv ˈlɔːŋɡə ɪn ə ˈzɒmbiː əˈpɒkəˌlɪps/",
-   "ar": "من سينجو لفترة أطول في نهاية العالم من الزومبي؟"
+   "ar": "مين هيصمد أكتر في نهاية الزومبي؟"
   },
   {
    "i": 7,
@@ -69,7 +69,7 @@
    "end": 933.49,
    "en": "They're all up there. Okay.",
    "ipa": "/ðer ɔːl ʌp ðer ˌəʊˈkeɪ/",
-   "ar": "كلهم هناك. تمام."
+   "ar": "كلهن فوق. ماشي."
   }
  ]
 }

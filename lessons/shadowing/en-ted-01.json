@@ -13,7 +13,7 @@
    "end": 21.0,
    "en": "The noise is coming from your strict companion: your alarm clock.",
    "ipa": "/ðə nɔɪz ɪz ˈkʌmɪŋ frəm jɔː strɪkt kəˈmpænjən jɔː əˈlɒrm klɒk/",
-   "ar": "يأتي الضجيج من رفيقك الصارم: المنبه الخاص بك."
+   "ar": "الصوت جاي من صاحبك الصارم: المنبه بتاعك."
   },
   {
    "i": 1,
@@ -21,7 +21,7 @@
    "end": 36.0,
    "en": "This is due to a phenomenon called sleep inertia.",
    "ipa": "/ðɪs ɪz duː tə ə fəˈnɒməˌnɒn kɔːld sliːp ˌɪˈnɜːʃə/",
-   "ar": "ويرجع ذلك إلى ظاهرة تسمى الجمود أثناء النوم."
+   "ar": "ده بسبب حاجة اسمها خمول النوم."
   },
   {
    "i": 2,
@@ -29,7 +29,7 @@
    "end": 68.0,
    "en": "Sometimes, they’re remarkably seamless; but other times glitches and holdovers arise.",
    "ipa": "/səˈmtaɪmz ðeɪ reɪ rɪˈmɒrkəbliː ˈsiːmləs bət ˈʌðə taɪmz ˈɡlɪtʃɪz ənd ˈhəʊˌldəʊvəz əˈaɪz/",
-   "ar": "في بعض الأحيان، تكون سلسة بشكل ملحوظ؛ ولكن في أحيان أخرى تنشأ مواطن الخلل والاحتفاظ بها."
+   "ar": "ساعات بتبقى سلسة جدًا، وساعات تانية تطلع مشاكل وبقايا من النوم."
   },
   {
    "i": 3,
@@ -37,7 +37,7 @@
    "end": 99.0,
    "en": "For example, neurotransmitters like adenosine and GABA inhibit wakefulness and promote sleep.",
    "ipa": "/fə ɪˈɡzæmpəl neurotransmitters laɪk əˈdenəˌsiːn ənd ˈɡɒbə ˌɪˈnhɪbət wakefulness ənd prəˈməʊt sliːp/",
-   "ar": "على سبيل المثال، تمنع الناقلات العصبية مثل الأدينوزين وGABA اليقظة وتعزز النوم."
+   "ar": "مثلًا، نواقل عصبية زي الأدينوزين والجابا بتمنع الصحيان وتشجع النوم."
   },
   {
    "i": 4,
@@ -45,7 +45,7 @@
    "end": 145.0,
    "en": "And its intensity and duration can vary depending on a few factors.",
    "ipa": "/ənd ɪts ɪˈntensətiː ənd ˈdʊˈreɪʃən kən ˈveriː dɪˈpendɪŋ ɒn ə fjuː ˈfæktəz/",
-   "ar": "ويمكن أن تختلف كثافته ومدته اعتمادًا على عدة عوامل."
+   "ar": "وقوتها ومدتها بتختلف على حسب كام عامل."
   },
   {
    "i": 5,
@@ -53,7 +53,7 @@
    "end": 193.0,
    "en": "This can have dramatic consequences.",
    "ipa": "/ðɪs kən həv drəˈmætɪk ˈkɒnsəˌkwensəz/",
-   "ar": "وهذا يمكن أن يكون له عواقب وخيمة."
+   "ar": "ده ممكن يكون له نتايج كبيرة."
   },
   {
    "i": 6,
@@ -61,7 +61,7 @@
    "end": 224.0,
    "en": "We experience four sleep stages, the first three getting progressively deeper.",
    "ipa": "/wiː ɪˈkspɪriːəns fɔːr sliːp ˈsteɪdʒəz ðə fɜːst θriː ˈɡetɪŋ prɒˈɡresɪvliː ˈdiːpə/",
-   "ar": "إننا نمر بأربع مراحل من النوم، الثلاث الأولى تصبح أعمق تدريجيًا."
+   "ar": "إحنا بنعدي أربع مراحل نوم، وأول تلاتة بيبقوا أعمق وأعمق."
   },
   {
    "i": 7,
@@ -69,7 +69,7 @@
    "end": 242.0,
    "en": "Waking during slow wave sleep tends to cause worse sleep inertia.",
    "ipa": "/ˈweɪkɪŋ ˈdʊrɪŋ sləʊ weɪv sliːp tendz tə kɒz wɜːs sliːp ˌɪˈnɜːʃə/",
-   "ar": "يميل الاستيقاظ أثناء نوم الموجة البطيئة إلى التسبب في حالة من الجمود أثناء النوم."
+   "ar": "الصحيان في مرحلة النوم البطيء غالبًا بيعمل خمول أسوأ."
   }
  ]
 }

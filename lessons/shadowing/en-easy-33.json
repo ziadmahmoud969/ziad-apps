@@ -13,7 +13,7 @@
    "end": 13.89,
    "en": "No, I don't. Sorry. English.",
    "ipa": "/nəʊ aɪ dəʊnt ˈsɒriː ˈɪŋɡlɪʃ/",
-   "ar": "لا أنا لا. آسف. إنجليزي."
+   "ar": "لأ، مش بتكلم. آسف. إنجليزي."
   },
   {
    "i": 1,
@@ -21,7 +21,7 @@
    "end": 100.0,
    "en": "They're all in his body.",
    "ipa": "/ðer ɔːl ɪn hɪz ˈbɒdiː/",
-   "ar": "كلهم في جسده"
+   "ar": "كلهم في جسمه."
   },
   {
    "i": 2,
@@ -29,7 +29,7 @@
    "end": 218.76,
    "en": "Not my cup of tea. Well done. Well done.",
    "ipa": "/nɒt maɪ kʌp əv tiː wel dʌn wel dʌn/",
-   "ar": "ليس كوب الشاي الخاص بي. أحسنت. أحسنت."
+   "ar": "مش من نوعي المفضل. برافو. برافو."
   },
   {
    "i": 3,
@@ -37,7 +37,7 @@
    "end": 410.54,
    "en": "She's under the weather.",
    "ipa": "/ʃiːz ˈʌndə ðə ˈweðə/",
-   "ar": "إنها تحت الطقس."
+   "ar": "هي تعبانة شوية."
   },
   {
    "i": 4,
@@ -45,7 +45,7 @@
    "end": 506.43,
    "en": "That was actually too easy. Yep.",
    "ipa": "/ðæt wəz ˈæˌktʃuːəliː tuː ˈiːziː jep/",
-   "ar": "وكان ذلك في الواقع سهلاً للغاية. نعم."
+   "ar": "ده كان سهل أوي بصراحة. أيوه."
   },
   {
    "i": 5,
@@ -53,7 +53,7 @@
    "end": 670.0,
    "en": "When was the last time you were over the moon?",
    "ipa": "/wen wəz ðə læst taɪm juː wə ˈəʊvə ðə muːn/",
-   "ar": "متى كانت آخر مرة كنت على سطح القمر؟"
+   "ar": "آخر مرة كنت طاير من الفرح إمتى؟"
   },
   {
    "i": 6,
@@ -61,7 +61,7 @@
    "end": 762.0,
    "en": "On a wooden floor, which doesn't matter.",
    "ipa": "/ɒn ə ˈwʊdən flɔːr wɪtʃ ˈdʌzənt ˈmætə/",
-   "ar": "على أرضية خشبية، وهذا لا يهم."
+   "ar": "على أرضية خشب، وده مش مهم."
   },
   {
    "i": 7,
@@ -69,7 +69,7 @@
    "end": 842.61,
    "en": "There is a stroller. A pram. A pram.",
    "ipa": "/ðer ɪz ə ˈstrəʊlə ə pram ə pram/",
-   "ar": "هناك عربة أطفال. عربة أطفال. عربة أطفال."
+   "ar": "فيه عربية أطفال. عربية بيبي. عربية بيبي."
   }
  ]
 }

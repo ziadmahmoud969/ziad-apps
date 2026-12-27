@@ -13,7 +13,7 @@
    "end": 56.81,
    "en": "Audio engineers aim to avoid feedback at all costs.",
    "ipa": "/ˈɒdiːˌəʊ ˈendʒəˈnɪrz eɪm tə əˈvɔɪd ˈfiːˌdbæk ət ɔːl kɒsts/",
-   "ar": "يهدف مهندسو الصوت إلى تجنب ردود الفعل بأي ثمن."
+   "ar": "مهندسو الصوت بيحاولوا يتجنبوا الرجيع الصوتي بأي تكلفة."
   },
   {
    "i": 1,
@@ -21,7 +21,7 @@
    "end": 62.0,
    "en": "Yet predicting when it will happen isn’t always simple.",
    "ipa": "/jet prɪˈdɪktɪŋ wen ɪt wɪl ˈhæpən isn tiː ˈɔːˌlweɪz ˈsɪmpəl/",
-   "ar": "ومع ذلك، فإن التنبؤ بموعد حدوث ذلك ليس بالأمر السهل دائمًا."
+   "ar": "بس توقع إمتى هيحصل مش دايمًا سهل."
   },
   {
    "i": 2,
@@ -29,7 +29,7 @@
    "end": 78.0,
    "en": "A microphone picks up sound waves and converts them into electrical signals.",
    "ipa": "/ə ˈmaɪkrəˌfəʊn pɪks ʌp saʊnd weɪvz ənd ˈkɒnvəts ðəm ˈɪntuː ɪˈlektrɪkəl ˈsɪɡnəlz/",
-   "ar": "يلتقط الميكروفون الموجات الصوتية ويحولها إلى إشارات كهربائية."
+   "ar": "المايك بيلتقط موجات الصوت ويحولها لإشارات كهربية."
   },
   {
    "i": 3,
@@ -37,7 +37,7 @@
    "end": 174.0,
    "en": "But a loop gain greater than one triggers runaway positive feedback.",
    "ipa": "/bət ə luːp ɡeɪn ˈɡreɪtə ðən wʌn ˈtrɪɡəz ˈrʌnəˌweɪ ˈpɒzətɪv ˈfiːˌdbæk/",
-   "ar": "لكن كسب الحلقة أكبر من واحد يؤدي إلى ردود فعل إيجابية جامحة."
+   "ar": "بس لو مكسب الدورة أكبر من واحد، بيبدأ رجيع صوتي خارج عن السيطرة."
   },
   {
    "i": 4,
@@ -45,7 +45,7 @@
    "end": 200.0,
    "en": "But other factors are more difficult to account for.",
    "ipa": "/bət ˈʌðə ˈfæktəz ə mɔːr ˈdɪfəkəlt tə əˈkaʊnt fə/",
-   "ar": "لكن العوامل الأخرى أكثر صعوبة في أخذها في الاعتبار."
+   "ar": "بس فيه عوامل تانية صعب نحسبها."
   },
   {
    "i": 5,
@@ -53,7 +53,7 @@
    "end": 244.0,
    "en": "They then use a digital tool that removes that sliver of sound.",
    "ipa": "/ðeɪ ðen juːs ə ˈdɪdʒətəl tuːl ðæt riːˈmuːvz ðæt ˈslɪvə əv saʊnd/",
-   "ar": "ثم يستخدمون أداة رقمية تزيل شريحة الصوت تلك."
+   "ar": "بعدين بيستخدموا أداة رقمية تشيل الشريحة دي من الصوت."
   },
   {
    "i": 6,
@@ -61,7 +61,7 @@
    "end": 301.0,
    "en": "Positive feedback loops can even explain how disease spreads.",
    "ipa": "/ˈpɒzətɪv ˈfiːˌdbæk luːps kən ˈiːvɪn ɪˈkspleɪn haʊ dɪˈziːz spredz/",
-   "ar": "يمكن لحلقات ردود الفعل الإيجابية أن تشرح كيفية انتشار المرض."
+   "ar": "دورات الرجيع الصوتي الإيجابي ممكن تفسّر حتى انتشار المرض."
   },
   {
    "i": 7,
@@ -69,7 +69,7 @@
    "end": 351.0,
    "en": "For disease spread, it’s more people’s social distancing, masking, and getting vaccinated.",
    "ipa": "/fə dɪˈziːz spred ɪt es mɔːr ˈpiːpəl es ˈsəʊʃəl ˈdɪstənsɪŋ ˈmæskɪŋ ənd ˈɡetɪŋ ˈvæksəneɪtɪd/",
-   "ar": "بالنسبة لانتشار المرض، فإن الأمر يتعلق بالمزيد من التباعد الاجتماعي للناس، وارتداء الأقنعة، والحصول على التطعيم."
+   "ar": "في انتشار المرض، الموضوع أكتر في التباعد الاجتماعي والكمامة والتطعيم."
   }
  ]
 }

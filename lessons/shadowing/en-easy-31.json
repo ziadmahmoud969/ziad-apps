@@ -13,7 +13,7 @@
    "end": 13.89,
    "en": "No, I don't. Sorry. English.",
    "ipa": "/nəʊ aɪ dəʊnt ˈsɒriː ˈɪŋɡlɪʃ/",
-   "ar": "لا أنا لا. آسف. إنجليزي."
+   "ar": "لأ، مش بتكلم. آسف. إنجليزي."
   },
   {
    "i": 1,
@@ -21,7 +21,7 @@
    "end": 185.0,
    "en": "Everyday words you're going to be using.",
    "ipa": "/ˈevriːˈdeɪ wɜːdz jʊr ˈɡəʊɪŋ tə biː ˈjuːzɪŋ/",
-   "ar": "الكلمات اليومية التي ستستخدمها."
+   "ar": "كلمات يومية إنت هتستخدمها."
   },
   {
    "i": 2,
@@ -29,7 +29,7 @@
    "end": 336.83,
    "en": "Advertising to put the pronunciation on the ad. Yeah. Right.",
    "ipa": "/ˈædvəˌtaɪzɪŋ tə pʊt ðə prəʊˌnʌnsiːˈeɪʃən ɒn ðə æd jæ raɪt/",
-   "ar": "الإعلان لوضع النطق على الإعلان. نعم. يمين."
+   "ar": "الإعلانات بتحط النطق في الإعلان. أيوه. صح."
   },
   {
    "i": 3,
@@ -37,7 +37,7 @@
    "end": 479.93,
    "en": "This is obviously something you used to call it.",
    "ipa": "/ðɪs ɪz ˈɒbviːəsliː ˈsʌmθɪŋ juː juːzd tə kɔːl ɪt/",
-   "ar": "من الواضح أن هذا هو الشيء الذي اعتدت أن تسميه."
+   "ar": "ده واضح إن ده اللي كنت بتسميه."
   },
   {
    "i": 4,
@@ -45,7 +45,7 @@
    "end": 573.28,
    "en": "Can you imagine what the American one is? Leure. No.",
    "ipa": "/kən juː ˌɪˈmædʒən wʌt ðə əˈmerəkən wʌn ɪz leure nəʊ/",
-   "ar": "هل يمكنك أن تتخيل ما هو الأمريكي؟ لور. لا."
+   "ar": "تقدر تتخيل الأمريكي بيبقى إيه؟ لور. لأ."
   },
   {
    "i": 5,
@@ -53,7 +53,7 @@
    "end": 626.0,
    "en": "Aluminum or aluminum. Aluminum.",
    "ipa": "/əˈluːmənəm ə əˈluːmənəm əˈluːmənəm/",
-   "ar": "الألومنيوم أو الألومنيوم. الألومنيوم."
+   "ar": "ألومينيوم ولا ألومينم. ألومينم."
   },
   {
    "i": 6,
@@ -61,7 +61,7 @@
    "end": 700.05,
    "en": "Well, that's all 10.",
    "ipa": "/wel ðæts ɔːl/",
-   "ar": "حسنا، هذا كل شيء 10."
+   "ar": "طيب، ده العشرة كلهم."
   },
   {
    "i": 7,
@@ -69,7 +69,7 @@
    "end": 787.0,
    "en": "The E is off.",
    "ipa": "/ðə iː ɪz ɔːf/",
-   "ar": "E معطل."
+   "ar": "الـE شايلة."
   }
  ]
 }
