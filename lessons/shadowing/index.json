@@ -216,6 +216,62 @@
      "file": "en-easy-27.json",
      "level": "A2",
      "minutes": 5
+    },
+    {
+     "id": "en-easy-28",
+     "title": "English Conversations for Shopping | Easy English 220",
+     "videoId": "yl--RTTtKLs",
+     "file": "en-easy-28.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-29",
+     "title": "Conversations with Non-native English Speakers | Easy English 219",
+     "videoId": "nAEKNUt6t6s",
+     "file": "en-easy-29.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-30",
+     "title": "Listening Comprehension: Life in Germany vs the UK | Easy English",
+     "videoId": "5K4Pr9Jts5s",
+     "file": "en-easy-30.json",
+     "level": "A2",
+     "minutes": 4
+    },
+    {
+     "id": "en-easy-31",
+     "title": "The Easy English Podcast #83 - American English vs British Englis",
+     "videoId": "PL0gmUlWLEY",
+     "file": "en-easy-31.json",
+     "level": "B1",
+     "minutes": 9
+    },
+    {
+     "id": "en-easy-32",
+     "title": "Learn English with Real CONVERSATIONS | Easy English 216",
+     "videoId": "WwVywwXCVgw",
+     "file": "en-easy-32.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-33",
+     "title": "The Easy English Podcast #81 - 10 Useful Idioms for English Conve",
+     "videoId": "FxgpbBmclnI",
+     "file": "en-easy-33.json",
+     "level": "B1",
+     "minutes": 8
+    },
+    {
+     "id": "en-easy-34",
+     "title": "Everyday Conversations with Strangers | Easy English 214",
+     "videoId": "1sTNgmmL06Y",
+     "file": "en-easy-34.json",
+     "level": "A2",
+     "minutes": 10
     }
    ]
   },
@@ -266,6 +322,46 @@
      "file": "en-movie-01.json",
      "level": "A2",
      "minutes": 1
+    },
+    {
+     "id": "en-movie-02",
+     "title": "Better Call Saul - I’m In a War. I Need a Soldier (S5E5) | Moviec",
+     "videoId": "XFd0AuDcbhU",
+     "file": "en-movie-02.json",
+     "level": "A2",
+     "minutes": 1
+    },
+    {
+     "id": "en-movie-03",
+     "title": "Better Call Saul - Rich Calls Out Kim (S5E5) | Movieclips",
+     "videoId": "mOx7zKpxXeg",
+     "file": "en-movie-03.json",
+     "level": "A2",
+     "minutes": 1
+    },
+    {
+     "id": "en-movie-04",
+     "title": "Better Call Saul - Mr. X Broke Into Kevin's House (S5E5) | Moviec",
+     "videoId": "O968ZLJh_FU",
+     "file": "en-movie-04.json",
+     "level": "A2",
+     "minutes": 2
+    },
+    {
+     "id": "en-movie-05",
+     "title": "S.W.A.T. - CRAZY Apartment Shootout (S3E21) | Movieclips",
+     "videoId": "QZhLVrPnX7Q",
+     "file": "en-movie-05.json",
+     "level": "A2",
+     "minutes": 2
+    },
+    {
+     "id": "en-movie-06",
+     "title": "Better Call Saul - Saul & Kim Con Mesa Verde (S5E5) | Movieclips",
+     "videoId": "vCUU8kbVc-Y",
+     "file": "en-movie-06.json",
+     "level": "A2",
+     "minutes": 2
     }
    ]
   },
@@ -291,6 +387,159 @@
      "file": "en-cartoon-02.json",
      "level": "A1",
      "minutes": 1
+    }
+   ]
+  },
+  {
+   "id": "ted-ed",
+   "name": "TED-Ed",
+   "kind": "learn",
+   "tint": "#6B3FF2",
+   "desc": "",
+   "videos": [
+    {
+     "id": "en-ted-01",
+     "title": "Why does it sometimes feel impossible to wake up? - Andrew McHill",
+     "videoId": "ngjMB3Cq8tk",
+     "file": "en-ted-01.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-02",
+     "title": "Why is it so hard to solve world hunger? - Stephanie H. Smith",
+     "videoId": "Jt-18xu2hGg",
+     "file": "en-ted-02.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-03",
+     "title": "Why does a microphone go eeeEEEeeeeEE? - Shannon Odell",
+     "videoId": "j2IWjZe09q8",
+     "file": "en-ted-03.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-04",
+     "title": "How to walk correctly - Allegra Pearl",
+     "videoId": "hrISPUpa3sc",
+     "file": "en-ted-04.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-05",
+     "title": "What is borderline personality disorder? - Anees Bahji",
+     "videoId": "o5S5YWSfoK4",
+     "file": "en-ted-05.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-06",
+     "title": "What happens if you accidentally eat moldy food? - Josephine Wee",
+     "videoId": "1IVlILdETAw",
+     "file": "en-ted-06.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-07",
+     "title": "5 outrageous experiments that were awarded a Nobel Prize - Shanno",
+     "videoId": "fqL9dt6QHWg",
+     "file": "en-ted-07.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-08",
+     "title": "What's happening inside a pinball machine? - Lane Gunderman",
+     "videoId": "dkocGur84i8",
+     "file": "en-ted-08.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-09",
+     "title": "Why is pepper such a popular spice? - Carolyn Beans",
+     "videoId": "aDblEBU41nA",
+     "file": "en-ted-09.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-10",
+     "title": "Is salt the most important ingredient in history? - Carolyn Beans",
+     "videoId": "nBVuemyrMgE",
+     "file": "en-ted-10.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-11",
+     "title": "How to effectively use visuals in your presentation",
+     "videoId": "bw5tzcoEG88",
+     "file": "en-ted-11.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-12",
+     "title": "Can you solve the Billy Bonka riddle? - Edwin F. Meyer",
+     "videoId": "8EtdC9Bjubk",
+     "file": "en-ted-12.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-13",
+     "title": "What if you didn’t brush your teeth for a year? - Justin Merritt",
+     "videoId": "8RPK5KwYhgA",
+     "file": "en-ted-13.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-14",
+     "title": "Scary stories to watch in the dark (if you dare…)",
+     "videoId": "nXvKDYRvTno",
+     "file": "en-ted-14.json",
+     "level": "B1",
+     "minutes": 12
+    },
+    {
+     "id": "en-ted-15",
+     "title": "5 sneaky ways stores get you to spend more",
+     "videoId": "a_4eFB8pPwI",
+     "file": "en-ted-15.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-16",
+     "title": "This animal could live forever… and you’ve never heard of it - Ra",
+     "videoId": "NPJ9KZqrl50",
+     "file": "en-ted-16.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-17",
+     "title": "Why is Queen Victoria so controversial? - Carolyn Harris",
+     "videoId": "JjhrN0FcHpM",
+     "file": "en-ted-17.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-18",
+     "title": "6 ways to be more persuasive",
+     "videoId": "G3hXvByzLHs",
+     "file": "en-ted-18.json",
+     "level": "B1",
+     "minutes": 2
     }
    ]
   }
