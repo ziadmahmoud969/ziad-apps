@@ -1,0 +1,54 @@
+name: App screens
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - 'tools/screens/**'
+      - '.github/workflows/screens.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  screens:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Chrome
+        uses: browser-actions/setup-chrome@v1
+        id: chrome
+
+      - name: Install dependencies
+        run: npm install --no-save --no-audit --no-fund puppeteer-core@23
+
+      - name: Walk every screen
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: node tools/screens/run.mjs
+
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screens
+          path: screens/
+          retention-days: 30
+
+      - name: Publish screenshots to the repo
+        if: always()
+        run: |
+          git config user.name "screens-bot"
+          git config user.email "screens-bot@users.noreply.github.com"
+          git add screens
+          if git diff --cached --quiet; then echo "no screenshot changes"; else
+            git commit -m "Screens: refresh from run ${{ github.run_number }}"
+            git push
+          fi
