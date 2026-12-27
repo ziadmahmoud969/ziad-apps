@@ -1,0 +1,547 @@
+{
+ "schema": 2,
+ "updated": "2026-12-27",
+ "channels": [
+  {
+   "id": "easy-english",
+   "name": "Easy English",
+   "kind": "learn",
+   "tint": "#6B3FF2",
+   "desc": "مقابلات في الشارع بإنجليزي حقيقي وبسيط",
+   "videos": [
+    {
+     "id": "en-easy-01",
+     "title": "What are you doing today?",
+     "videoId": "G2xWg2ckKHI",
+     "file": "en-easy-01.json",
+     "level": "A2",
+     "minutes": 1
+    },
+    {
+     "id": "en-easy-02",
+     "title": "Do you speak another language?",
+     "videoId": "RpIQnLllZx0",
+     "file": "en-easy-02.json",
+     "level": "A2",
+     "minutes": 1
+    },
+    {
+     "id": "en-easy-03",
+     "title": "A message to the world",
+     "videoId": "hCeMliPzG6A",
+     "file": "en-easy-03.json",
+     "level": "B1",
+     "minutes": 1
+    },
+    {
+     "id": "en-easy-05",
+     "title": "Can GERMAN STUDENTS Make CONVERSATIONS in ENGLISH? | Easy English 222",
+     "videoId": "-dgmtJzmOic",
+     "file": "en-easy-05.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-06",
+     "title": "The Easy English Podcast #95 - 10 Different Ways to Say 'SORRY' | Easy",
+     "videoId": "6TqJ61h7OmQ",
+     "file": "en-easy-06.json",
+     "level": "B1",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-07",
+     "title": "Conversations in English on ZOOM | Easy English 237",
+     "videoId": "9Kn14bCrtK0",
+     "file": "en-easy-07.json",
+     "level": "A2",
+     "minutes": 4
+    },
+    {
+     "id": "en-easy-08",
+     "title": "The Easy English Podcast #103 - Conversations About Friendship - Easy ",
+     "videoId": "A3lus5bZ3A4",
+     "file": "en-easy-08.json",
+     "level": "B1",
+     "minutes": 8
+    },
+    {
+     "id": "en-easy-09",
+     "title": "CONVERSATIONS and Vocabulary for TOURISTS | Easy English 223",
+     "videoId": "HU9wGpwUa4U",
+     "file": "en-easy-09.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-10",
+     "title": "Conversations in the Past/Present/Future Tense",
+     "videoId": "JjEJQzRQFa0",
+     "file": "en-easy-10.json",
+     "level": "A2",
+     "minutes": 5
+    },
+    {
+     "id": "en-easy-11",
+     "title": "The Easy English Podcast #102 - How to be Indirect in Conversations | ",
+     "videoId": "JtmfRwBZONY",
+     "file": "en-easy-11.json",
+     "level": "B1",
+     "minutes": 8
+    },
+    {
+     "id": "en-easy-12",
+     "title": "Everyday Conversations with Strangers | Easy English 224",
+     "videoId": "TwBYlBjbokU",
+     "file": "en-easy-12.json",
+     "level": "A2",
+     "minutes": 5
+    },
+    {
+     "id": "en-easy-13",
+     "title": "CONVERSATIONS with Retired People: Life Advice | Easy English 226",
+     "videoId": "UsvNXyblKz8",
+     "file": "en-easy-13.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-14",
+     "title": "The Easy English Podcast #93 - We Tested Our Relationship… English Con",
+     "videoId": "XWMEzACl6Xs",
+     "file": "en-easy-14.json",
+     "level": "B1",
+     "minutes": 9
+    },
+    {
+     "id": "en-easy-15",
+     "title": "CONVERSATIONS in British Pubs | Easy English 225",
+     "videoId": "YVijbzh48kk",
+     "file": "en-easy-15.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-16",
+     "title": "Everyday CONVERSATIONS and VOCABULARY for Shopping | Easy English 227",
+     "videoId": "b7WcAmzNZ88",
+     "file": "en-easy-16.json",
+     "level": "A2",
+     "minutes": 5
+    },
+    {
+     "id": "en-easy-17",
+     "title": "The Easy English Podcast #104 - Expressions Native Speakers REALLY Use",
+     "videoId": "bB4DwsBX8WQ",
+     "file": "en-easy-17.json",
+     "level": "B1",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-18",
+     "title": "Get Confident Speaking English in Weeks!",
+     "videoId": "bsrT3tETGaQ",
+     "file": "en-easy-18.json",
+     "level": "A2",
+     "minutes": 1
+    },
+    {
+     "id": "en-easy-19",
+     "title": "CONVERSATIONS With COUPLES | Easy English 241",
+     "videoId": "ePUNaOW8EZQ",
+     "file": "en-easy-19.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-20",
+     "title": "Conversations and Vocabulary for WORK | Easy English 231",
+     "videoId": "j1fh6RTIxx4",
+     "file": "en-easy-20.json",
+     "level": "A2",
+     "minutes": 5
+    },
+    {
+     "id": "en-easy-21",
+     "title": "The Easy English Podcast #100 - We Answer YOUR Questions | Easy Englis",
+     "videoId": "jfBDcoWUKHs",
+     "file": "en-easy-21.json",
+     "level": "B1",
+     "minutes": 12
+    },
+    {
+     "id": "en-easy-22",
+     "title": "ESSENTIAL Vocabulary... with REAL Phone CONVERSATIONS | Easy English 2",
+     "videoId": "mgYE-v02kds",
+     "file": "en-easy-22.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-23",
+     "title": "REAL Christmas CONVERSATIONS with British People | Easy English 242",
+     "videoId": "mrFPJ0e99YY",
+     "file": "en-easy-23.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-24",
+     "title": "CONVERSATIONS with COUPLES in BRIGHTON | Easy English 229",
+     "videoId": "mzNcsRmuK7I",
+     "file": "en-easy-24.json",
+     "level": "A2",
+     "minutes": 5
+    },
+    {
+     "id": "en-easy-25",
+     "title": "The Easy English Podcast #86 - 5 Ways to SURVIVE a British Pub | Easy ",
+     "videoId": "r48EkZoSFmQ",
+     "file": "en-easy-25.json",
+     "level": "B1",
+     "minutes": 8
+    },
+    {
+     "id": "en-easy-26",
+     "title": "English CONVERSATION Practice | Easy English 239",
+     "videoId": "rueXDmgCKCY",
+     "file": "en-easy-26.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-27",
+     "title": "Conversations in English For Tourists | Easy English 233",
+     "videoId": "v8ecvyglvJ8",
+     "file": "en-easy-27.json",
+     "level": "A2",
+     "minutes": 5
+    },
+    {
+     "id": "en-easy-28",
+     "title": "English Conversations for Shopping | Easy English 220",
+     "videoId": "yl--RTTtKLs",
+     "file": "en-easy-28.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-29",
+     "title": "Conversations with Non-native English Speakers | Easy English 219",
+     "videoId": "nAEKNUt6t6s",
+     "file": "en-easy-29.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-30",
+     "title": "Listening Comprehension: Life in Germany vs the UK | Easy English",
+     "videoId": "5K4Pr9Jts5s",
+     "file": "en-easy-30.json",
+     "level": "A2",
+     "minutes": 4
+    },
+    {
+     "id": "en-easy-31",
+     "title": "The Easy English Podcast #83 - American English vs British Englis",
+     "videoId": "PL0gmUlWLEY",
+     "file": "en-easy-31.json",
+     "level": "B1",
+     "minutes": 9
+    },
+    {
+     "id": "en-easy-32",
+     "title": "Learn English with Real CONVERSATIONS | Easy English 216",
+     "videoId": "WwVywwXCVgw",
+     "file": "en-easy-32.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-33",
+     "title": "The Easy English Podcast #81 - 10 Useful Idioms for English Conve",
+     "videoId": "FxgpbBmclnI",
+     "file": "en-easy-33.json",
+     "level": "B1",
+     "minutes": 8
+    },
+    {
+     "id": "en-easy-34",
+     "title": "Everyday Conversations with Strangers | Easy English 214",
+     "videoId": "1sTNgmmL06Y",
+     "file": "en-easy-34.json",
+     "level": "A2",
+     "minutes": 10
+    }
+   ]
+  },
+  {
+   "id": "national-theatre",
+   "name": "National Theatre",
+   "kind": "theatre",
+   "tint": "#B23B5B",
+   "desc": "مشاهد من مسرحيات كلاسيكية",
+   "videos": [
+    {
+     "id": "en-theatre-01",
+     "title": "Romeo & Juliet — the balcony",
+     "videoId": "iQCqmyvqfzQ",
+     "file": "en-theatre-01.json",
+     "level": "B1",
+     "minutes": 1
+    },
+    {
+     "id": "en-theatre-02",
+     "title": "Macbeth — O full of scorpions",
+     "videoId": "aQNxioB-dQM",
+     "file": "en-theatre-02.json",
+     "level": "B1",
+     "minutes": 1
+    },
+    {
+     "id": "en-theatre-03",
+     "title": "A Midsummer Night's Dream",
+     "videoId": "AeHJ7MJf1r0",
+     "file": "en-theatre-03.json",
+     "level": "B1",
+     "minutes": 1
+    }
+   ]
+  },
+  {
+   "id": "zafaron",
+   "name": "Learn English with Movies",
+   "kind": "movie",
+   "tint": "#1F6FB2",
+   "desc": "مشاهد قصيرة من أفلام",
+   "videos": [
+    {
+     "id": "en-movie-01",
+     "title": "Harry Potter — meeting for the first time",
+     "videoId": "gm9iyEvnVTA",
+     "file": "en-movie-01.json",
+     "level": "A2",
+     "minutes": 1
+    },
+    {
+     "id": "en-movie-02",
+     "title": "Better Call Saul - I’m In a War. I Need a Soldier (S5E5) | Moviec",
+     "videoId": "XFd0AuDcbhU",
+     "file": "en-movie-02.json",
+     "level": "A2",
+     "minutes": 1
+    },
+    {
+     "id": "en-movie-03",
+     "title": "Better Call Saul - Rich Calls Out Kim (S5E5) | Movieclips",
+     "videoId": "mOx7zKpxXeg",
+     "file": "en-movie-03.json",
+     "level": "A2",
+     "minutes": 1
+    },
+    {
+     "id": "en-movie-04",
+     "title": "Better Call Saul - Mr. X Broke Into Kevin's House (S5E5) | Moviec",
+     "videoId": "O968ZLJh_FU",
+     "file": "en-movie-04.json",
+     "level": "A2",
+     "minutes": 2
+    },
+    {
+     "id": "en-movie-05",
+     "title": "S.W.A.T. - CRAZY Apartment Shootout (S3E21) | Movieclips",
+     "videoId": "QZhLVrPnX7Q",
+     "file": "en-movie-05.json",
+     "level": "A2",
+     "minutes": 2
+    },
+    {
+     "id": "en-movie-06",
+     "title": "Better Call Saul - Saul & Kim Con Mesa Verde (S5E5) | Movieclips",
+     "videoId": "vCUU8kbVc-Y",
+     "file": "en-movie-06.json",
+     "level": "A2",
+     "minutes": 2
+    }
+   ]
+  },
+  {
+   "id": "english-singsing",
+   "name": "English Singsing",
+   "kind": "cartoon",
+   "tint": "#1F9D63",
+   "desc": "كرتون وحوارات بسيطة",
+   "videos": [
+    {
+     "id": "en-cartoon-01",
+     "title": "Whose bike is this?",
+     "videoId": "nsqfrAF7OLI",
+     "file": "en-cartoon-01.json",
+     "level": "A1",
+     "minutes": 1
+    },
+    {
+     "id": "en-cartoon-02",
+     "title": "Can I come in?",
+     "videoId": "jTkZFqu3FsQ",
+     "file": "en-cartoon-02.json",
+     "level": "A1",
+     "minutes": 1
+    }
+   ]
+  },
+  {
+   "id": "ted-ed",
+   "name": "TED-Ed",
+   "kind": "learn",
+   "tint": "#6B3FF2",
+   "desc": "",
+   "videos": [
+    {
+     "id": "en-ted-01",
+     "title": "Why does it sometimes feel impossible to wake up? - Andrew McHill",
+     "videoId": "ngjMB3Cq8tk",
+     "file": "en-ted-01.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-02",
+     "title": "Why is it so hard to solve world hunger? - Stephanie H. Smith",
+     "videoId": "Jt-18xu2hGg",
+     "file": "en-ted-02.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-03",
+     "title": "Why does a microphone go eeeEEEeeeeEE? - Shannon Odell",
+     "videoId": "j2IWjZe09q8",
+     "file": "en-ted-03.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-04",
+     "title": "How to walk correctly - Allegra Pearl",
+     "videoId": "hrISPUpa3sc",
+     "file": "en-ted-04.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-05",
+     "title": "What is borderline personality disorder? - Anees Bahji",
+     "videoId": "o5S5YWSfoK4",
+     "file": "en-ted-05.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-06",
+     "title": "What happens if you accidentally eat moldy food? - Josephine Wee",
+     "videoId": "1IVlILdETAw",
+     "file": "en-ted-06.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-07",
+     "title": "5 outrageous experiments that were awarded a Nobel Prize - Shanno",
+     "videoId": "fqL9dt6QHWg",
+     "file": "en-ted-07.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-08",
+     "title": "What's happening inside a pinball machine? - Lane Gunderman",
+     "videoId": "dkocGur84i8",
+     "file": "en-ted-08.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-09",
+     "title": "Why is pepper such a popular spice? - Carolyn Beans",
+     "videoId": "aDblEBU41nA",
+     "file": "en-ted-09.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-10",
+     "title": "Is salt the most important ingredient in history? - Carolyn Beans",
+     "videoId": "nBVuemyrMgE",
+     "file": "en-ted-10.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-11",
+     "title": "How to effectively use visuals in your presentation",
+     "videoId": "bw5tzcoEG88",
+     "file": "en-ted-11.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-12",
+     "title": "Can you solve the Billy Bonka riddle? - Edwin F. Meyer",
+     "videoId": "8EtdC9Bjubk",
+     "file": "en-ted-12.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-13",
+     "title": "What if you didn’t brush your teeth for a year? - Justin Merritt",
+     "videoId": "8RPK5KwYhgA",
+     "file": "en-ted-13.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-14",
+     "title": "Scary stories to watch in the dark (if you dare…)",
+     "videoId": "nXvKDYRvTno",
+     "file": "en-ted-14.json",
+     "level": "B1",
+     "minutes": 12
+    },
+    {
+     "id": "en-ted-15",
+     "title": "5 sneaky ways stores get you to spend more",
+     "videoId": "a_4eFB8pPwI",
+     "file": "en-ted-15.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-16",
+     "title": "This animal could live forever… and you’ve never heard of it - Ra",
+     "videoId": "NPJ9KZqrl50",
+     "file": "en-ted-16.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-17",
+     "title": "Why is Queen Victoria so controversial? - Carolyn Harris",
+     "videoId": "JjhrN0FcHpM",
+     "file": "en-ted-17.json",
+     "level": "B1",
+     "minutes": 2
+    },
+    {
+     "id": "en-ted-18",
+     "title": "6 ways to be more persuasive",
+     "videoId": "G3hXvByzLHs",
+     "file": "en-ted-18.json",
+     "level": "B1",
+     "minutes": 2
+    }
+   ]
+  }
+ ]
+}
