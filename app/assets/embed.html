@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Player</title>
+<style>
+  html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hidden;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+  #pl,#pl iframe{width:100%;height:100%;border:0;display:block}
+  #msg{position:absolute;left:0;right:0;bottom:0;display:none;padding:6px 10px;background:rgba(0,0,0,.72);
+    color:#ffb4b4;font-size:11px;font-weight:700;line-height:1.4;text-align:center}
+</style>
+</head>
+<body>
+<div id="pl"></div>
+<p id="msg"></p>
+<script>
+/* The shadowing screen embeds this page in an iframe. It is served to the WebView from the app's
+   own https origin (MainActivity intercepts it), because YouTube refuses to embed a player on a
+   page that has no https origin and answers with error 153. */
+function q(name){
+  var m = new RegExp("[?&]" + name + "=([^&]*)").exec(location.search);
+  return m ? decodeURIComponent(m[1].replace(/\+/g, " ")) : "";
+}
+var VID = q("v");
+var ORIGIN = location.origin && location.origin !== "null" ? location.origin : "https://com.ziad.englishapp";
+var player = null, apiReady = false, started = false, plain = false, last = -1, tick = 0;
+/* youtube.com first: this is the host that played in 3.39-3.47. youtube-nocookie is only the
+   retry target, because it refuses some origins and answers with error 153. */
+var HOSTS = ["https://www.youtube.com", "https://www.youtube-nocookie.com"], hostIx = 0, retried = false;
+
+function post(o){
+  try { if (window.parent && window.parent !== window) window.parent.postMessage(o, "*"); } catch(e) { }
+}
+function showMsg(t){
+  var el = document.getElementById("msg");
+  if (!t) { el.style.display = "none"; el.textContent = ""; return; }
+  el.textContent = t;
+  el.style.display = "block";
+}
+function plainIframe(){
+  plain = true;
+  document.getElementById("pl").innerHTML =
+    '<iframe src="' + HOSTS[hostIx] + '/embed/' + encodeURIComponent(VID)
+    + '?playsinline=1&rel=0&modestbranding=1&controls=1&iv_load_policy=3&origin=' + encodeURIComponent(ORIGIN) + '"'
+    + ' allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen frameborder="0"></iframe>';
+  post({ sh:"plain" });
+}
+function onErr(code){
+  started = false;
+  post({ sh:"err", code:code });
+  showMsg("YouTube error " + code);
+  /* 150/101 = the owner does not allow embedding, 153 = the request carried no referrer,
+     2/5/100 = the id or the player was refused. One retry on the other embed host. */
+  if (!retried && (code === 153 || code === 150 || code === 101 || code === 2 || code === 5 || code === 100)) {
+    retried = true; hostIx = 1; plainIframe();
+  }
+}
+function makeApi(){
+  document.getElementById("pl").innerHTML = '<div id="pl"></div>';
+  try {
+    player = new YT.Player("pl", {
+      videoId: VID,
+      /* back to the player that actually plays: YouTube's own controls stay, because hiding them
+         is what broke loading. rel:0 + modestbranding keep the end screen and branding minimal. */
+      playerVars: { playsinline:1, rel:0, modestbranding:1, controls:1, fs:1,
+                    iv_load_policy:3, origin:ORIGIN },
+      events: {
+        onReady: function(e){
+          started = true; showMsg("");
+          post({ sh:"ready", d: e.target.getDuration() || 0 });
+          try { e.target.pauseVideo(); } catch(x) { }
+        },
+        onStateChange: function(e){ post({ sh:"state", s:e.data }); },
+        onError: function(e){ onErr(e.data); }
+      }
+    });
+  } catch(x) { plainIframe(); }
+}
+window.onYouTubeIframeAPIReady = function(){ apiReady = true; makeApi(); };
+
+/* the api script never arrived: fall back to the plain embed so the lesson still plays */
+setTimeout(function(){ if (!apiReady && !player && !plain) plainIframe(); }, 6000);
+setTimeout(function(){
+  if (!started && !plain) showMsg("Player did not start — check the connection");
+}, 15000);
+
+/* time to the parent, four times a second, only while something is moving */
+setInterval(function(){
+  if (!player || !player.getCurrentTime) return;
+  var t = 0, d = 0;
+  try { t = player.getCurrentTime() || 0; d = player.getDuration() || 0; } catch(e) { return; }
+  if (Math.abs(t - last) < 0.04) return;
+  last = t;
+  post({ sh:"time", t:t, d:d });
+}, 250);
+
+/* commands from the app page */
+window.addEventListener("message", function(ev){
+  var m = ev.data;
+  if (!m || m.sh !== "cmd") return;
+  if (!player || !player.getCurrentTime) { post({ sh:"noplayer" }); return; }
+  try {
+    if (m.c === "play") {
+      if (typeof m.t === "number") player.seekTo(m.t, true);
+      player.playVideo();
+    } else if (m.c === "pause") {
+      player.pauseVideo();
+    } else if (m.c === "seek") {
+      player.seekTo(m.t || 0, true);
+    } else if (m.c === "mute") {
+      if (m.on) player.mute(); else player.unMute();
+    }
+  } catch(e) { }
+});
+</script>
+<script src="https://www.youtube.com/iframe_api"></script>
+</body>
+</html>
