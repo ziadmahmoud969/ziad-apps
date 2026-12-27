@@ -1,0 +1,149 @@
+[
+ {
+  "name": "home",
+  "route": "home",
+  "ok": true,
+  "note": "",
+  "file": "screens/home.png"
+ },
+ {
+  "name": "plan",
+  "route": "plan",
+  "ok": true,
+  "note": "",
+  "file": "screens/plan.png"
+ },
+ {
+  "name": "lessons",
+  "route": "lessons",
+  "ok": true,
+  "note": "",
+  "file": "screens/lessons.png"
+ },
+ {
+  "name": "level-test",
+  "route": "test",
+  "ok": true,
+  "note": "",
+  "file": "screens/level-test.png"
+ },
+ {
+  "name": "rank",
+  "route": "rank",
+  "ok": true,
+  "note": "",
+  "file": "screens/rank.png"
+ },
+ {
+  "name": "progress",
+  "route": "progress",
+  "ok": true,
+  "note": "",
+  "file": "screens/progress.png"
+ },
+ {
+  "name": "review",
+  "route": "review",
+  "ok": true,
+  "note": "",
+  "file": "screens/review.png"
+ },
+ {
+  "name": "words",
+  "route": "words",
+  "ok": true,
+  "note": "",
+  "file": "screens/words.png"
+ },
+ {
+  "name": "sentences",
+  "route": "sentences",
+  "ok": true,
+  "note": "",
+  "file": "screens/sentences.png"
+ },
+ {
+  "name": "units",
+  "route": "units",
+  "ok": true,
+  "note": "",
+  "file": "screens/units.png"
+ },
+ {
+  "name": "ask",
+  "route": "ask",
+  "ok": true,
+  "note": "",
+  "file": "screens/ask.png"
+ },
+ {
+  "name": "account",
+  "route": "account",
+  "ok": true,
+  "note": "",
+  "file": "screens/account.png"
+ },
+ {
+  "name": "settings",
+  "route": "settings",
+  "ok": true,
+  "note": "",
+  "file": "screens/settings.png"
+ },
+ {
+  "name": "support",
+  "route": "support",
+  "ok": true,
+  "note": "",
+  "file": "screens/support.png"
+ },
+ {
+  "name": "updates",
+  "route": "updates",
+  "ok": true,
+  "note": "",
+  "file": "screens/updates.png"
+ },
+ {
+  "name": "shadow-library",
+  "route": "shadow",
+  "ok": true,
+  "note": "",
+  "file": "screens/shadow-library.png"
+ },
+ {
+  "name": "shadow-lesson",
+  "route": "shadowv:en-easy-01",
+  "ok": true,
+  "note": "6 sentences, first: What are you doing today?",
+  "file": "screens/shadow-lesson.png"
+ },
+ {
+  "name": "shadow-lesson-2",
+  "route": "shadowv:en-ted-01",
+  "ok": true,
+  "note": "8 sentences, first: The noise is coming from your strict com",
+  "file": "screens/shadow-lesson-2.png"
+ },
+ {
+  "name": "shadow-typing",
+  "route": "shadowv:en-easy-02",
+  "ok": true,
+  "note": "6 sentences, first: Do you speak another language?",
+  "file": "screens/shadow-typing.png"
+ },
+ {
+  "name": "shadow-feedback",
+  "route": "shadowv:en-easy-01 (record)",
+  "ok": true,
+  "note": "score 47%",
+  "file": "screens/shadow-feedback.png"
+ },
+ {
+  "name": "first-open",
+  "route": "home (no-level)",
+  "ok": true,
+  "note": "opens home without forcing the test, test button present",
+  "file": "screens/first-open.png"
+ }
+]
