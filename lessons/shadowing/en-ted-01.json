@@ -1,0 +1,75 @@
+{
+ "id": "en-ted-01",
+ "level": "B1",
+ "title": "Why does it sometimes feel impossible to wake up? - Andrew McHill",
+ "channel": "TED-Ed",
+ "videoId": "ngjMB3Cq8tk",
+ "auto": true,
+ "source": "https://www.youtube.com/watch?v=ngjMB3Cq8tk",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 14.0,
+   "end": 21.0,
+   "en": "The noise is coming from your strict companion: your alarm clock.",
+   "ipa": "/ðə nɔɪz ɪz ˈkʌmɪŋ frəm jɔː strɪkt kəˈmpænjən jɔː əˈlɒrm klɒk/",
+   "ar": "يأتي الضجيج من رفيقك الصارم: المنبه الخاص بك."
+  },
+  {
+   "i": 1,
+   "start": 32.0,
+   "end": 36.0,
+   "en": "This is due to a phenomenon called sleep inertia.",
+   "ipa": "/ðɪs ɪz duː tə ə fəˈnɒməˌnɒn kɔːld sliːp ˌɪˈnɜːʃə/",
+   "ar": "ويرجع ذلك إلى ظاهرة تسمى الجمود أثناء النوم."
+  },
+  {
+   "i": 2,
+   "start": 61.0,
+   "end": 68.0,
+   "en": "Sometimes, they’re remarkably seamless; but other times glitches and holdovers arise.",
+   "ipa": "/səˈmtaɪmz ðeɪ reɪ rɪˈmɒrkəbliː ˈsiːmləs bət ˈʌðə taɪmz ˈɡlɪtʃɪz ənd ˈhəʊˌldəʊvəz əˈaɪz/",
+   "ar": "في بعض الأحيان، تكون سلسة بشكل ملحوظ؛ ولكن في أحيان أخرى تنشأ مواطن الخلل والاحتفاظ بها."
+  },
+  {
+   "i": 3,
+   "start": 92.0,
+   "end": 99.0,
+   "en": "For example, neurotransmitters like adenosine and GABA inhibit wakefulness and promote sleep.",
+   "ipa": "/fə ɪˈɡzæmpəl neurotransmitters laɪk əˈdenəˌsiːn ənd ˈɡɒbə ˌɪˈnhɪbət wakefulness ənd prəˈməʊt sliːp/",
+   "ar": "على سبيل المثال، تمنع الناقلات العصبية مثل الأدينوزين وGABA اليقظة وتعزز النوم."
+  },
+  {
+   "i": 4,
+   "start": 140.0,
+   "end": 145.0,
+   "en": "And its intensity and duration can vary depending on a few factors.",
+   "ipa": "/ənd ɪts ɪˈntensətiː ənd ˈdʊˈreɪʃən kən ˈveriː dɪˈpendɪŋ ɒn ə fjuː ˈfæktəz/",
+   "ar": "ويمكن أن تختلف كثافته ومدته اعتمادًا على عدة عوامل."
+  },
+  {
+   "i": 5,
+   "start": 191.0,
+   "end": 193.0,
+   "en": "This can have dramatic consequences.",
+   "ipa": "/ðɪs kən həv drəˈmætɪk ˈkɒnsəˌkwensəz/",
+   "ar": "وهذا يمكن أن يكون له عواقب وخيمة."
+  },
+  {
+   "i": 6,
+   "start": 218.0,
+   "end": 224.0,
+   "en": "We experience four sleep stages, the first three getting progressively deeper.",
+   "ipa": "/wiː ɪˈkspɪriːəns fɔːr sliːp ˈsteɪdʒəz ðə fɜːst θriː ˈɡetɪŋ prɒˈɡresɪvliː ˈdiːpə/",
+   "ar": "إننا نمر بأربع مراحل من النوم، الثلاث الأولى تصبح أعمق تدريجيًا."
+  },
+  {
+   "i": 7,
+   "start": 237.26,
+   "end": 242.0,
+   "en": "Waking during slow wave sleep tends to cause worse sleep inertia.",
+   "ipa": "/ˈweɪkɪŋ ˈdʊrɪŋ sləʊ weɪv sliːp tendz tə kɒz wɜːs sliːp ˌɪˈnɜːʃə/",
+   "ar": "يميل الاستيقاظ أثناء نوم الموجة البطيئة إلى التسبب في حالة من الجمود أثناء النوم."
+  }
+ ]
+}

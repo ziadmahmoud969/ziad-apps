@@ -1,0 +1,75 @@
+{
+ "id": "en-ted-08",
+ "level": "B1",
+ "title": "What's happening inside a pinball machine? - Lane Gunderman",
+ "channel": "TED-Ed",
+ "videoId": "dkocGur84i8",
+ "auto": true,
+ "source": "https://www.youtube.com/watch?v=dkocGur84i8",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 102.0,
+   "end": 106.0,
+   "en": "And all these systems were governed by Boolean logic.",
+   "ipa": "/ənd ɔːl ðiːz ˈsɪstəmz wə ˈɡʌvənd baɪ buːˈliːən ˈlɒdʒɪk/",
+   "ar": "وكل هذه الأنظمة كانت محكومة بالمنطق البولياني."
+  },
+  {
+   "i": 1,
+   "start": 114.0,
+   "end": 118.0,
+   "en": "First, we might rack up points by hitting these three switches.",
+   "ipa": "/fɜːst wiː maɪt ræk ʌp pɔɪnts baɪ ˈhɪtɪŋ ðiːz θriː ˈswɪtʃəz/",
+   "ar": "أولاً، قد نتمكن من جمع النقاط عن طريق الضغط على هذه المفاتيح الثلاثة."
+  },
+  {
+   "i": 2,
+   "start": 141.0,
+   "end": 145.0,
+   "en": "This interaction is how an AND Boolean operator works.",
+   "ipa": "/ðɪs ˌɪntəˈækʃən ɪz haʊ æn ənd buːˈliːən ˈɒpəˌeɪtə wɜːks/",
+   "ar": "هذا التفاعل هو كيفية عمل عامل التشغيل AND."
+  },
+  {
+   "i": 3,
+   "start": 186.0,
+   "end": 190.0,
+   "en": "Since it was closed, the NOT gate opens it.",
+   "ipa": "/sɪns ɪt wəz kləʊzd ðə nɒt ɡeɪt ˈəʊpənz ɪt/",
+   "ar": "وبما أنها كانت مغلقة، فإن بوابة NOT تفتحها."
+  },
+  {
+   "i": 4,
+   "start": 190.0,
+   "end": 195.0,
+   "en": "But now that it's open, hitting that same trigger again would close it.",
+   "ipa": "/bət naʊ ðæt ɪts ˈəʊpən ˈhɪtɪŋ ðæt seɪm ˈtrɪɡə əˈɡen wʊd kləʊs ɪt/",
+   "ar": "لكن الآن بعد أن أصبح مفتوحًا، فإن الضغط على نفس الزناد مرة أخرى سيغلقه."
+  },
+  {
+   "i": 5,
+   "start": 228.0,
+   "end": 233.0,
+   "en": "On their own, triggering one of these operators slightly alters the table.",
+   "ipa": "/ɒn ðer əʊn ˈtrɪɡəɪŋ wʌn əv ðiːz ˈɒpəˌeɪtəz ˈslaɪtliː ˈɔːltəz ðə ˈteɪbəl/",
+   "ar": "من تلقاء نفسها، يؤدي تشغيل أحد هؤلاء المشغلين إلى تغيير الجدول قليلاً."
+  },
+  {
+   "i": 6,
+   "start": 249.0,
+   "end": 256.0,
+   "en": "With more computational power, Boolean operations can be performed faster and in parallel.",
+   "ipa": "/wɪð mɔːr ˌkɒmpjuːˈteɪʃənəl ˈpaʊə buːˈliːən ˌɒpəˈeɪʃənz kən biː pəˈfɔːrmd ˈfæstə ənd ɪn ˈperəˌlel/",
+   "ar": "مع المزيد من القوة الحسابية، يمكن إجراء العمليات المنطقية بشكل أسرع وبالتوازي."
+  },
+  {
+   "i": 7,
+   "start": 307.0,
+   "end": 308.0,
+   "en": "But there’s a catch.",
+   "ipa": "/bət ðer es ə kætʃ/",
+   "ar": "ولكن هناك مشكلة."
+  }
+ ]
+}

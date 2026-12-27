@@ -1,0 +1,75 @@
+{
+ "id": "en-ted-03",
+ "level": "B1",
+ "title": "Why does a microphone go eeeEEEeeeeEE? - Shannon Odell",
+ "channel": "TED-Ed",
+ "videoId": "j2IWjZe09q8",
+ "auto": true,
+ "source": "https://www.youtube.com/watch?v=j2IWjZe09q8",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 52.0,
+   "end": 56.81,
+   "en": "Audio engineers aim to avoid feedback at all costs.",
+   "ipa": "/ˈɒdiːˌəʊ ˈendʒəˈnɪrz eɪm tə əˈvɔɪd ˈfiːˌdbæk ət ɔːl kɒsts/",
+   "ar": "يهدف مهندسو الصوت إلى تجنب ردود الفعل بأي ثمن."
+  },
+  {
+   "i": 1,
+   "start": 56.81,
+   "end": 62.0,
+   "en": "Yet predicting when it will happen isn’t always simple.",
+   "ipa": "/jet prɪˈdɪktɪŋ wen ɪt wɪl ˈhæpən isn tiː ˈɔːˌlweɪz ˈsɪmpəl/",
+   "ar": "ومع ذلك، فإن التنبؤ بموعد حدوث ذلك ليس بالأمر السهل دائمًا."
+  },
+  {
+   "i": 2,
+   "start": 71.0,
+   "end": 78.0,
+   "en": "A microphone picks up sound waves and converts them into electrical signals.",
+   "ipa": "/ə ˈmaɪkrəˌfəʊn pɪks ʌp saʊnd weɪvz ənd ˈkɒnvəts ðəm ˈɪntuː ɪˈlektrɪkəl ˈsɪɡnəlz/",
+   "ar": "يلتقط الميكروفون الموجات الصوتية ويحولها إلى إشارات كهربائية."
+  },
+  {
+   "i": 3,
+   "start": 168.0,
+   "end": 174.0,
+   "en": "But a loop gain greater than one triggers runaway positive feedback.",
+   "ipa": "/bət ə luːp ɡeɪn ˈɡreɪtə ðən wʌn ˈtrɪɡəz ˈrʌnəˌweɪ ˈpɒzətɪv ˈfiːˌdbæk/",
+   "ar": "لكن كسب الحلقة أكبر من واحد يؤدي إلى ردود فعل إيجابية جامحة."
+  },
+  {
+   "i": 4,
+   "start": 196.0,
+   "end": 200.0,
+   "en": "But other factors are more difficult to account for.",
+   "ipa": "/bət ˈʌðə ˈfæktəz ə mɔːr ˈdɪfəkəlt tə əˈkaʊnt fə/",
+   "ar": "لكن العوامل الأخرى أكثر صعوبة في أخذها في الاعتبار."
+  },
+  {
+   "i": 5,
+   "start": 237.0,
+   "end": 244.0,
+   "en": "They then use a digital tool that removes that sliver of sound.",
+   "ipa": "/ðeɪ ðen juːs ə ˈdɪdʒətəl tuːl ðæt riːˈmuːvz ðæt ˈslɪvə əv saʊnd/",
+   "ar": "ثم يستخدمون أداة رقمية تزيل شريحة الصوت تلك."
+  },
+  {
+   "i": 6,
+   "start": 296.0,
+   "end": 301.0,
+   "en": "Positive feedback loops can even explain how disease spreads.",
+   "ipa": "/ˈpɒzətɪv ˈfiːˌdbæk luːps kən ˈiːvɪn ɪˈkspleɪn haʊ dɪˈziːz spredz/",
+   "ar": "يمكن لحلقات ردود الفعل الإيجابية أن تشرح كيفية انتشار المرض."
+  },
+  {
+   "i": 7,
+   "start": 344.0,
+   "end": 351.0,
+   "en": "For disease spread, it’s more people’s social distancing, masking, and getting vaccinated.",
+   "ipa": "/fə dɪˈziːz spred ɪt es mɔːr ˈpiːpəl es ˈsəʊʃəl ˈdɪstənsɪŋ ˈmæskɪŋ ənd ˈɡetɪŋ ˈvæksəneɪtɪd/",
+   "ar": "بالنسبة لانتشار المرض، فإن الأمر يتعلق بالمزيد من التباعد الاجتماعي للناس، وارتداء الأقنعة، والحصول على التطعيم."
+  }
+ ]
+}
