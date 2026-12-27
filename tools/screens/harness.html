@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=430,initial-scale=1">
+<link rel="stylesheet" href="../../app/assets/style.css">
+</head>
+<body>
+<div id="app"></div><nav id="nav"></nav><div id="ovl" class="ovl"></div>
+<script>
+/* Every screen is rendered with a fake native bridge and a signed-in test session,
+   so a headless browser can walk the whole app without a phone. */
+window.SH2_BASE_OVERRIDE = '../../app/assets/lessons/shadowing/';
+window.__errors = [];
+window.onerror = function(m, s, l){ window.__errors.push(String(m) + ' @' + l); };
+window.addEventListener('unhandledrejection', function(e){ window.__errors.push('promise: ' + e.reason); });
+window.AndroidStore = {
+  getItem: function(k){ try { return localStorage.getItem('k_' + k); } catch(e){ return null; } },
+  setItem: function(k, v){ try { localStorage.setItem('k_' + k, v); } catch(e){} },
+  delItem: function(k){ try { localStorage.removeItem('k_' + k); } catch(e){} },
+  getState: function(){ return ''; }, setState: function(){},
+  recHas: function(){ return true; }, recDur: function(){ return 4200; },
+  recStart: function(){ return true; }, recStop: function(){ return 'rec-1'; },
+  recPlay: function(){ return true; }, recStopPlay: function(){},
+  micState: function(){ return 'granted'; }, askMic: function(){ return true; }, micDiag: function(){ return 'ok'; },
+  srReady: function(){ return 'ok'; }, srStart: function(){ return true; },
+  srGet: function(){ return 'done|hello how are you'; }, srHeard: function(){ return ''; },
+  srStop: function(){}, srCancel: function(){},
+  speak: function(){ return 0; }, stopSpeak: function(){},
+  showAd: function(){},
+  /* the real app does its HTTP in Java; here the same call goes through fetch and answers on
+     the same callback the bridge uses, so the app's networking code runs unchanged */
+  net: function(id, method, url, body, token, ctype){
+    /* the test run is offline by design: only same-origin files are read, everything else
+       (accounts, updates, GitHub) answers "offline" instead of hitting the network */
+    let abs = url;
+    try { abs = new URL(url, location.href).href; } catch(e) { abs = String(url); }
+    if (abs.indexOf(location.origin) !== 0) {
+      window.onNet(id, JSON.stringify({ ok: false, err: 'offline in test' }));
+      return;
+    }
+    const opt = { method: (method || 'GET').toUpperCase(), headers: {} };
+    if (body) { opt.body = body; opt.headers['Content-Type'] = ctype === 'form' ? 'application/x-www-form-urlencoded' : 'application/json'; }
+    if (token) opt.headers['Authorization'] = 'Bearer ' + token;
+    fetch(abs, opt).then(function(r){
+      return r.text().then(function(t){
+        window.onNet(id, JSON.stringify({ ok: r.ok, status: r.status, body: t }));
+      });
+    }).catch(function(e){
+      window.onNet(id, JSON.stringify({ ok: false, err: String(e && e.message || e) }));
+    });
+  },
+  appInfo: function(){ return '{"v":"3.48","code":56}'; },
+  deviceInfo: function(){ return '{"model":"CI","os":"14","sdk":34}'; },
+  shareLink: function(){ return true; }, shareApk: function(){ return true; },
+  openUrl: function(){ return true; }, openPlayer: function(){ return true; },
+  canInstall: function(){ return 0; }, startUpdate: function(){}
+};
+try {
+  localStorage.setItem('eng_session_v1', JSON.stringify({uid:'u1', email:'screens@ci', name:'Ziad', idToken:'t', refresh:'r', exp: Date.now() + 9e6}));
+} catch(e){}
+</script>
+<script src="../../app/assets/data.js"></script>
+<script src="../../app/assets/content.js"></script>
+<script src="../../app/assets/sentences.js"></script>
+<script src="../../app/assets/testbank.js"></script>
+<script src="../../app/assets/units.js"></script>
+<script src="../../app/assets/lessons.js"></script>
+<script src="../../app/assets/shadow2.js"></script>
+<script src="../../app/assets/app.js"></script>
+<script>
+(function(){
+  ST.level = 'A2'; ST.name = 'Ziad';
+  var target = (location.search.match(/[?&]screen=([^&]*)/) || [])[1];
+  target = target ? decodeURIComponent(target) : 'home';
+  var flow = (location.search.match(/[?&]flow=([^&]*)/) || [])[1] || '';
+  /* the app serves its player from a private https origin that only the WebView resolves;
+     in a plain browser the same page is loaded from disk instead */
+  window.sh2EmbedSrc = function(){ var l = SH2.lesson || {}; return '../../app/assets/embed.html?v=' + encodeURIComponent(l.videoId || ''); };
+  if (flow === 'no-level') {
+    /* a brand-new install: no level stored, no test taken */
+    try { ST.level = ''; ST.levelDefault = false; ST.score = 0; } catch(e) {}
+  }
+  try { go(target, true); } catch(e) { window.__errors.push('route ' + target + ': ' + e.message); }
+  if (flow === 'record') {
+    /* the whole point: tap record, stop it, and see whether a result appears on screen */
+    setTimeout(function(){ try { sh2MicTap(); } catch(e) { window.__errors.push('mic: ' + e.message); } }, 400);
+    setTimeout(function(){ try { sh2StopRec(); } catch(e) { window.__errors.push('stop: ' + e.message); } }, 1400);
+    setTimeout(function(){
+      var ring = document.querySelector('.sh2ring');
+      var note = document.querySelector('.sh2note');
+      var okEl = document.querySelector('.sh2ok');
+      window.__feedback = {
+        shown: !!(ring || note || okEl),
+        kind: ring ? 'score' : (note ? 'message' : (okEl ? 'badge' : 'none')),
+        text: ((note && note.textContent) || (ring && ring.parentElement && ring.parentElement.textContent) || '').slice(0, 160),
+        phase: (typeof SH2 !== 'undefined' && SH2.phase) || ''
+      };
+    }, 3200);
+  }
+  if (flow === 'no-level') {
+    setTimeout(function(){
+      window.__nolevel = {
+        route: String(route),
+        home: !!document.querySelector('[data-go="test"]'),
+        text: ((document.getElementById('app') || {}).innerText || '').slice(0, 60)
+      };
+    }, 900);
+  }
+  window.__ready = true;
+})();
+</script>
+</body>
+</html>
