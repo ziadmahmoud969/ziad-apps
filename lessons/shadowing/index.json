@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "channels": [
   {
    "id": "easy-english",
@@ -32,6 +32,190 @@
      "file": "en-easy-03.json",
      "level": "B1",
      "minutes": 1
+    },
+    {
+     "id": "en-easy-05",
+     "title": "Can GERMAN STUDENTS Make CONVERSATIONS in ENGLISH? | Easy English 222",
+     "videoId": "-dgmtJzmOic",
+     "file": "en-easy-05.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-06",
+     "title": "The Easy English Podcast #95 - 10 Different Ways to Say 'SORRY' | Easy",
+     "videoId": "6TqJ61h7OmQ",
+     "file": "en-easy-06.json",
+     "level": "B1",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-07",
+     "title": "Conversations in English on ZOOM | Easy English 237",
+     "videoId": "9Kn14bCrtK0",
+     "file": "en-easy-07.json",
+     "level": "A2",
+     "minutes": 4
+    },
+    {
+     "id": "en-easy-08",
+     "title": "The Easy English Podcast #103 - Conversations About Friendship - Easy ",
+     "videoId": "A3lus5bZ3A4",
+     "file": "en-easy-08.json",
+     "level": "B1",
+     "minutes": 8
+    },
+    {
+     "id": "en-easy-09",
+     "title": "CONVERSATIONS and Vocabulary for TOURISTS | Easy English 223",
+     "videoId": "HU9wGpwUa4U",
+     "file": "en-easy-09.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-10",
+     "title": "Conversations in the Past/Present/Future Tense",
+     "videoId": "JjEJQzRQFa0",
+     "file": "en-easy-10.json",
+     "level": "A2",
+     "minutes": 5
+    },
+    {
+     "id": "en-easy-11",
+     "title": "The Easy English Podcast #102 - How to be Indirect in Conversations | ",
+     "videoId": "JtmfRwBZONY",
+     "file": "en-easy-11.json",
+     "level": "B1",
+     "minutes": 8
+    },
+    {
+     "id": "en-easy-12",
+     "title": "Everyday Conversations with Strangers | Easy English 224",
+     "videoId": "TwBYlBjbokU",
+     "file": "en-easy-12.json",
+     "level": "A2",
+     "minutes": 5
+    },
+    {
+     "id": "en-easy-13",
+     "title": "CONVERSATIONS with Retired People: Life Advice | Easy English 226",
+     "videoId": "UsvNXyblKz8",
+     "file": "en-easy-13.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-14",
+     "title": "The Easy English Podcast #93 - We Tested Our Relationship… English Con",
+     "videoId": "XWMEzACl6Xs",
+     "file": "en-easy-14.json",
+     "level": "B1",
+     "minutes": 9
+    },
+    {
+     "id": "en-easy-15",
+     "title": "CONVERSATIONS in British Pubs | Easy English 225",
+     "videoId": "YVijbzh48kk",
+     "file": "en-easy-15.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-16",
+     "title": "Everyday CONVERSATIONS and VOCABULARY for Shopping | Easy English 227",
+     "videoId": "b7WcAmzNZ88",
+     "file": "en-easy-16.json",
+     "level": "A2",
+     "minutes": 5
+    },
+    {
+     "id": "en-easy-17",
+     "title": "The Easy English Podcast #104 - Expressions Native Speakers REALLY Use",
+     "videoId": "bB4DwsBX8WQ",
+     "file": "en-easy-17.json",
+     "level": "B1",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-18",
+     "title": "Get Confident Speaking English in Weeks!",
+     "videoId": "bsrT3tETGaQ",
+     "file": "en-easy-18.json",
+     "level": "A2",
+     "minutes": 1
+    },
+    {
+     "id": "en-easy-19",
+     "title": "CONVERSATIONS With COUPLES | Easy English 241",
+     "videoId": "ePUNaOW8EZQ",
+     "file": "en-easy-19.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-20",
+     "title": "Conversations and Vocabulary for WORK | Easy English 231",
+     "videoId": "j1fh6RTIxx4",
+     "file": "en-easy-20.json",
+     "level": "A2",
+     "minutes": 5
+    },
+    {
+     "id": "en-easy-21",
+     "title": "The Easy English Podcast #100 - We Answer YOUR Questions | Easy Englis",
+     "videoId": "jfBDcoWUKHs",
+     "file": "en-easy-21.json",
+     "level": "B1",
+     "minutes": 12
+    },
+    {
+     "id": "en-easy-22",
+     "title": "ESSENTIAL Vocabulary... with REAL Phone CONVERSATIONS | Easy English 2",
+     "videoId": "mgYE-v02kds",
+     "file": "en-easy-22.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-23",
+     "title": "REAL Christmas CONVERSATIONS with British People | Easy English 242",
+     "videoId": "mrFPJ0e99YY",
+     "file": "en-easy-23.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-24",
+     "title": "CONVERSATIONS with COUPLES in BRIGHTON | Easy English 229",
+     "videoId": "mzNcsRmuK7I",
+     "file": "en-easy-24.json",
+     "level": "A2",
+     "minutes": 5
+    },
+    {
+     "id": "en-easy-25",
+     "title": "The Easy English Podcast #86 - 5 Ways to SURVIVE a British Pub | Easy ",
+     "videoId": "r48EkZoSFmQ",
+     "file": "en-easy-25.json",
+     "level": "B1",
+     "minutes": 8
+    },
+    {
+     "id": "en-easy-26",
+     "title": "English CONVERSATION Practice | Easy English 239",
+     "videoId": "rueXDmgCKCY",
+     "file": "en-easy-26.json",
+     "level": "A2",
+     "minutes": 6
+    },
+    {
+     "id": "en-easy-27",
+     "title": "Conversations in English For Tourists | Easy English 233",
+     "videoId": "v8ecvyglvJ8",
+     "file": "en-easy-27.json",
+     "level": "A2",
+     "minutes": 5
     }
    ]
   },
