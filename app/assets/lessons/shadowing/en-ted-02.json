@@ -1,0 +1,51 @@
+{
+ "id": "en-ted-02",
+ "level": "B1",
+ "title": "Why is it so hard to solve world hunger? - Stephanie H. Smith",
+ "channel": "TED-Ed",
+ "videoId": "Jt-18xu2hGg",
+ "auto": true,
+ "source": "https://www.youtube.com/watch?v=Jt-18xu2hGg",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 69.0,
+   "end": 74.0,
+   "en": "The production of resources, like food, is undeniably important.",
+   "ipa": "/ðə prəˈdʌkʃən əv ˈriːsɔːrsɪz laɪk fuːd ɪz ˌʌndɪˈnaɪəbliː ˌɪˈmpɔːrtənt/",
+   "ar": "إنتاج الموارد، زي الأكل، مهم بشكل مش قابل للنقاش."
+  },
+  {
+   "i": 1,
+   "start": 160.0,
+   "end": 165.0,
+   "en": "Having food doesn’t stop hunger if some families can’t afford it.",
+   "ipa": "/ˈhævɪŋ fuːd doesn tiː stɒp ˈhʌŋɡə ɪf sʌm ˈfæməliːz kən tiː əˈfɔːrd ɪt/",
+   "ar": "وجود الأكل مش بيمنع الجوع لو فيه عيلات مش قادرة تدفع."
+  },
+  {
+   "i": 2,
+   "start": 242.0,
+   "end": 248.0,
+   "en": "With these new metrics, policymakers can better see who's struggling and why.",
+   "ipa": "/wɪð ðiːz nuː ˈmetrɪks ˈpɒləsiːˌmeɪkəz kən ˈbetə siː huːz ˈstrʌɡəlɪŋ ənd waɪ/",
+   "ar": "بالمقاييس الجديدة دي، صانعو السياسات بيشوفوا أحسن مين تعبان وليه."
+  },
+  {
+   "i": 3,
+   "start": 386.0,
+   "end": 392.0,
+   "en": "And so, ending poverty isn’t only about producing more wealth to go around.",
+   "ipa": "/ənd səʊ ˈendɪŋ ˈpɒvətiː isn tiː ˈəʊnliː əˈbaʊt prəˈduːsɪŋ mɔːr welθ tə ɡəʊ əˈaʊnd/",
+   "ar": "وعشان كده، إنهاء الفقر مش بس إننا ننتج فلوس أكتر توزع."
+  },
+  {
+   "i": 4,
+   "start": 392.0,
+   "end": 396.0,
+   "en": "It's about building systems that alleviate these pressures.",
+   "ipa": "/ɪts əˈbaʊt ˈbɪldɪŋ ˈsɪstəmz ðæt əˈliːviːˌeɪt ðiːz ˈpreʃəz/",
+   "ar": "الموضوع إننا نبني أنظمة تخفف الضغوط دي."
+  }
+ ]
+}

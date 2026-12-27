@@ -1,0 +1,58 @@
+{
+ "id": "en-cartoon-02",
+ "level": "A1",
+ "title": "Can I come in?",
+ "channel": "English Singsing",
+ "videoId": "jTkZFqu3FsQ",
+ "source": "https://www.youtube.com/watch?v=jTkZFqu3FsQ",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 10.0,
+   "end": 11.54,
+   "en": "Hello, how are you?",
+   "ipa": "/həˈləʊ haʊ ə juː/",
+   "ar": "أهلاً، إزيك؟"
+  },
+  {
+   "i": 1,
+   "start": 13.0,
+   "end": 14.3,
+   "en": "I'm good, thanks.",
+   "ipa": "/aɪm ɡʊd θæŋks/",
+   "ar": "أنا كويس، شكرًا."
+  },
+  {
+   "i": 2,
+   "start": 16.0,
+   "end": 17.54,
+   "en": "Can I come in?",
+   "ipa": "/kən aɪ kʌm ɪn/",
+   "ar": "أقدر أدخل؟"
+  },
+  {
+   "i": 3,
+   "start": 18.0,
+   "end": 19.54,
+   "en": "Do you like apples?",
+   "ipa": "/duː juː laɪk ˈæpl̩z/",
+   "ar": "بتحب التفاح؟"
+  },
+  {
+   "i": 4,
+   "start": 22.0,
+   "end": 23.54,
+   "en": "Yes, I like apples.",
+   "ipa": "/jes aɪ laɪk ˈæpl̩z/",
+   "ar": "أيوه، بحب التفاح."
+  },
+  {
+   "i": 5,
+   "start": 39.0,
+   "end": 40.3,
+   "en": "No, thanks.",
+   "ipa": "/nəʊ θæŋks/",
+   "ar": "لأ، شكرًا."
+  }
+ ]
+}

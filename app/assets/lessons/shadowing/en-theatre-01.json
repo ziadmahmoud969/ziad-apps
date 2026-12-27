@@ -1,0 +1,58 @@
+{
+ "id": "en-theatre-01",
+ "level": "B1",
+ "title": "Romeo & Juliet — the balcony",
+ "channel": "National Theatre",
+ "videoId": "iQCqmyvqfzQ",
+ "source": "https://www.youtube.com/watch?v=iQCqmyvqfzQ",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 2.69,
+   "en": "Art thou not Romeo, and a Montague?",
+   "ipa": "/ɑːt ðaʊ nɒt ˈrəʊmiəʊ ənd ə ˈmɒntəɡjuː/",
+   "ar": "أما أنت روميو، من عيلة مونتاجيو؟"
+  },
+  {
+   "i": 1,
+   "start": 8.0,
+   "end": 11.46,
+   "en": "With love's light wings did I o'erperch these walls.",
+   "ipa": "/wɪð lʌvz laɪt wɪŋz dɪd aɪ ˌəʊvəˈpɜːtʃ ðiːz wɔːlz/",
+   "ar": "بأجنحة الحب الخفيفة عدّيت السور."
+  },
+  {
+   "i": 2,
+   "start": 18.0,
+   "end": 21.08,
+   "en": "Therefore thy kinsmen are no stop to me.",
+   "ipa": "/ˈðeəfɔː ðaɪ ˈkɪnzmən ə nəʊ stɒp tə miː/",
+   "ar": "فأهل بيتك مش مانعين عني."
+  },
+  {
+   "i": 3,
+   "start": 22.0,
+   "end": 25.46,
+   "en": "If they do see thee, they will murder thee.",
+   "ipa": "/ɪf ðeɪ duː siː ðiː ðeɪ wɪl ˈmɜːdə ðiː/",
+   "ar": "لو شافوك هيقتلوك."
+  },
+  {
+   "i": 4,
+   "start": 34.0,
+   "end": 37.85,
+   "en": "Thou knowest the mask of night is on my face.",
+   "ipa": "/ðaʊ ˈnəʊɪst ðə mɑːsk əv naɪt ɪz ɒn maɪ feɪs/",
+   "ar": "انت عارف إن قناع الليل على وشي."
+  },
+  {
+   "i": 5,
+   "start": 45.0,
+   "end": 46.54,
+   "en": "Dost thou love me?",
+   "ipa": "/dʌst ðaʊ lʌv miː/",
+   "ar": "إنت بتحبني؟"
+  }
+ ]
+}

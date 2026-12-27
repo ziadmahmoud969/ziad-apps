@@ -1,0 +1,58 @@
+{
+ "id": "en-movie-01",
+ "level": "A2",
+ "title": "Harry Potter — meeting for the first time",
+ "channel": "Learn English with Movies",
+ "videoId": "gm9iyEvnVTA",
+ "source": "https://www.youtube.com/watch?v=gm9iyEvnVTA",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 14.0,
+   "end": 16.31,
+   "en": "This is Scabbers, by the way.",
+   "ipa": "/ðɪs ɪz ˈskæbəz baɪ ðə weɪ/",
+   "ar": "ده سكابيرز بالمناسبة."
+  },
+  {
+   "i": 1,
+   "start": 21.0,
+   "end": 22.3,
+   "en": "Pathetic, isn't he?",
+   "ipa": "/pəˈθetɪk ˈɪznt hiː/",
+   "ar": "مثير للشفقة مش كده؟"
+  },
+  {
+   "i": 2,
+   "start": 31.0,
+   "end": 32.92,
+   "en": "Has anyone seen a toad?",
+   "ipa": "/həz ˈeniwʌn siːn ə təʊd/",
+   "ar": "حد شاف ضفدع؟"
+  },
+  {
+   "i": 3,
+   "start": 38.0,
+   "end": 39.54,
+   "en": "Are you doing magic?",
+   "ipa": "/ə juː ˈduːɪŋ ˈmædʒɪk/",
+   "ar": "إنت بتعمل سحر؟"
+  },
+  {
+   "i": 4,
+   "start": 45.0,
+   "end": 47.31,
+   "en": "Turn this stupid fat rat yellow.",
+   "ipa": "/tɜːn ðɪs ˈstjuːpɪd fæt ræt ˈjeləʊ/",
+   "ar": "حوّل الجرذ التخين الغبي ده أصفر."
+  },
+  {
+   "i": 5,
+   "start": 54.0,
+   "end": 56.31,
+   "en": "It's not very good, is it?",
+   "ipa": "/ɪts nɒt ˈveri ɡʊd ɪz ɪt/",
+   "ar": "مش حلو أوي، صح؟"
+  }
+ ]
+}

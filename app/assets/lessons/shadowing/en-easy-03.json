@@ -1,0 +1,58 @@
+{
+ "id": "en-easy-03",
+ "level": "B1",
+ "title": "A message to the world",
+ "channel": "Easy English",
+ "videoId": "hCeMliPzG6A",
+ "source": "https://www.youtube.com/watch?v=hCeMliPzG6A",
+ "sentences": [
+  {
+   "i": 0,
+   "start": 28.0,
+   "end": 31.46,
+   "en": "If you could say something to the entire world...",
+   "ipa": "/ɪf juː kʊd seɪ ˈsʌmθɪŋ tə ði ɪnˈtaɪə wɜːld/",
+   "ar": "لو تقدر تقول حاجة للعالم كله..."
+  },
+  {
+   "i": 1,
+   "start": 36.0,
+   "end": 37.54,
+   "en": "We are one family.",
+   "ipa": "/wiː ə wʌn ˈfæməli/",
+   "ar": "إحنا عيلة واحدة."
+  },
+  {
+   "i": 2,
+   "start": 44.0,
+   "end": 47.08,
+   "en": "Think of the people who are most vulnerable.",
+   "ipa": "/θɪŋk əv ðə ˈpiːpl̩ huː ə məʊst ˈvʌlnərəbl̩/",
+   "ar": "فكر في الناس الأضعف."
+  },
+  {
+   "i": 3,
+   "start": 52.0,
+   "end": 54.69,
+   "en": "Why would you give them that advice?",
+   "ipa": "/waɪ wʊd juː ɡɪv ðəm ðæt ədˈvaɪs/",
+   "ar": "ليه نصيحتك ليهم كده؟"
+  },
+  {
+   "i": 4,
+   "start": 59.0,
+   "end": 60.3,
+   "en": "Love yourself first.",
+   "ipa": "/lʌv jɔːˈself fɜːst/",
+   "ar": "حب نفسك الأول."
+  },
+  {
+   "i": 5,
+   "start": 65.0,
+   "end": 66.3,
+   "en": "Accept yourself.",
+   "ipa": "/əkˈsept jɔːˈself/",
+   "ar": "تقبّل نفسك."
+  }
+ ]
+}
